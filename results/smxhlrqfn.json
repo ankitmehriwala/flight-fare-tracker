@@ -1,0 +1,20 @@
+{
+ "id": "smxhlrqfn",
+ "request": {
+  "id": "smxhlrqfn",
+  "from": "BLR",
+  "to": "GAU",
+  "date": "2027-01-06",
+  "adults": 1,
+  "children": 0,
+  "infants": 0
+ },
+ "searched_at": "2026-12-10T19:16:25+05:30",
+ "count": 0,
+ "flights": [],
+ "notes": [
+  "Cleartrip failed: TimeoutError",
+  "EaseMyTrip failed: TimeoutError"
+ ],
+ "price_basis": "Total for 1 paying passenger(s), lowest of Cleartrip, EaseMyTrip and Google Flights; Cleartrip totals are its per-adult fare x passengers; infant fees not included"
+}

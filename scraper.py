@@ -32,8 +32,11 @@ notes = []
 
 
 def shot(page, name):
+    """Save a screenshot and the visible text of the page, for troubleshooting."""
     try:
-        page.screenshot(path=f"debug/{name}.png", full_page=True)
+        page.screenshot(path=f"debug/{name}.png")
+        with open(f"debug/{name}.txt", "w", encoding="utf-8") as f:
+            f.write(page.url + "\n\n" + page.inner_text("body")[:20000])
     except Exception:
         pass
 
@@ -84,7 +87,11 @@ def google_cheapest(page, dest):
             btn.first.click()
             page.wait_for_timeout(3000)
             break
-    page.wait_for_selector("text=Prices include", timeout=45000)
+    try:
+        page.wait_for_selector("text=Prices include", timeout=45000)
+    except Exception:
+        shot(page, f"google_{dest}_timeout")
+        raise
     page.wait_for_timeout(3000)
     data = page.evaluate(GF_JS)
     shot(page, f"google_{dest}")

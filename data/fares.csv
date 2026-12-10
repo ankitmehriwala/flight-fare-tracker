@@ -1,2 +1,2 @@
 date,qp_lowest,qp_google,qp_cleartrip,qp_ixigo,e6439_lowest,e6439_cleartrip,e6439_ixigo,e6439_google,e6439_indigo,note
-2026-12-10,15526,15526,16426,16426,17698,17698,18710,,17698,Checked manually + test runs
+2026-12-10,16426,17126,16426,16426,17698,17698,18710,,17698,ixigo IXB: QP1323 not found; ixigo PXN: 6E6439 not found

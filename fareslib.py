@@ -159,3 +159,46 @@ def google_list(page, frm, to, date, adults, children, tag):
         pass
     return [{"flights": [norm_flight(f) for f in i["flights"]], "dep": to24(i["dep"]),
              "price_total": to_int(i["price"])} for i in items if to_int(i["price"])]
+
+
+# ------------------------------------------------------------------ EaseMyTrip
+EMT_RE = re.compile(
+    r"([A-Za-z][A-Za-z .&]{1,30})\n([A-Z0-9]{2})-\s?(\d{1,4})\n+(\d\d:\d\d)\n+[^\n]+\n(\d\dh \d\dm)\n"
+    r"(Non-stop|\d+ stops?)\n(\d\d:\d\d)([^\n]*)\n+[^\n]+\n\s*([\d,]+)\nAvg")
+EMT_CITY = {}
+
+
+def easemytrip_list(page, frm, to, date, adults, children, infants, tag):
+    """All itineraries on EaseMyTrip. price_total is EaseMyTrip's total for all passengers."""
+    d = datetime.strptime(date, "%Y-%m-%d").strftime("%d/%m/%Y")
+    url = (f"https://flight.easemytrip.com/FlightList/Index?srch={frm}-{frm}-India|{to}-{to}-India|{d}"
+           f"&px={adults}-{children}-{infants}&cbn=0&ar=undefined&isow=true&isdm=true&lang=en-us"
+           f"&IsDoubleSeat=false&CCODE=IN&curr=INR&apptype=B2C")
+    for attempt in range(2):
+        page.goto(url, wait_until="domcontentloaded", timeout=60000)
+        try:
+            page.wait_for_function("() => /\\nAvg\\s/.test(document.body.innerText)", timeout=90000)
+            break
+        except Exception:
+            shot(page, f"easemytrip_{tag}_timeout{attempt + 1}")
+            if attempt == 1:
+                raise
+            page.wait_for_timeout(10000)
+    page.wait_for_timeout(2000)
+    for _ in range(15):  # results render as you scroll
+        page.mouse.wheel(0, 3000)
+        page.wait_for_timeout(500)
+    shot(page, f"easemytrip_{tag}")
+    out = []
+    for m in EMT_RE.finditer(page.inner_text("body")):
+        h, mi = re.match(r"(\d+)h (\d+)m", m.group(5)).groups()
+        out.append({
+            "airline": m.group(1).strip().replace("AkasaAir", "Akasa Air"),
+            "flight": f"{m.group(2)}-{m.group(3)}",
+            "dep": m.group(4),
+            "duration": f"{int(h)}h" + (f" {int(mi)}m" if int(mi) else ""),
+            "stops": m.group(6),
+            "arr": m.group(7) + (" +1" if "+" in (m.group(8) or "") else ""),
+            "price_total": to_int(m.group(9)),
+        })
+    return out

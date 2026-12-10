@@ -4,7 +4,7 @@ trips.json entry:
   {"id": "t1", "from": "BLR", "to": "IXB", "date": "2027-01-27", "adults": 1, "children": 1, "infants": 0,
    "airline": "Akasa Air", "flight": "QP-1323", "dep": "05:35", "arr": "08:30", "stops": "Non-stop",
    "legs": ["QP-1323"], "added": "2026-12-10"}
-history.csv: date,trip_id,lowest,google,cleartrip,note
+history.csv: date,trip_id,lowest,best,google,cleartrip,easemytrip,note
 """
 import csv
 import json
@@ -14,10 +14,11 @@ import traceback
 
 from playwright.sync_api import sync_playwright
 
-from fareslib import cleartrip_list, google_list, new_context, today_ist
+from fareslib import new_context, today_ist
+from search import LABEL, SOURCES, gather
 
 HIST = "data/history.csv"
-FIELDS = ["date", "trip_id", "lowest", "google", "cleartrip", "note"]
+FIELDS = ["date", "trip_id", "lowest", "best", "google", "cleartrip", "easemytrip", "note"]
 
 
 def main():
@@ -36,31 +37,23 @@ def main():
         browser, ctx = new_context(p)
         page = ctx.new_page()
         for (frm, to, date, ad, ch, inf), group in groups.items():
-            tag = f"{frm}-{to}-{date}"
             notes = []
-            ct, gl = [], []
-            try:
-                ct = cleartrip_list(page, frm, to, date, ad, ch, inf, tag)
-            except Exception as e:
-                notes.append(f"Cleartrip failed: {type(e).__name__}")
-                traceback.print_exc()
-            if not inf:
-                try:
-                    gl = google_list(page, frm, to, date, ad, ch, tag)
-                except Exception as e:
-                    notes.append(f"Google failed: {type(e).__name__}")
-                    traceback.print_exc()
+            req = {"id": f"{frm}-{to}-{date}", "from": frm, "to": to, "date": date,
+                   "adults": ad, "children": ch, "infants": inf}
+            got = gather(page, req, notes)
             for t in group:
                 pax = int(t.get("adults", 1)) + int(t.get("children", 0))
-                c = [r["price_pp"] * pax for r in ct
-                     if r["flight"] == t["flight"] and r["dep"] == t["dep"] and r["arr"] == t["arr"]]
-                g = [i["price_total"] for i in gl if i["flights"] and i["flights"][0] == t["flight"]
-                     and i["dep"] == t["dep"]]
-                row = {"date": today, "trip_id": t["id"], "google": min(g) if g else "",
-                       "cleartrip": min(c) if c else "", "note": "; ".join(notes)}
-                vals = [v for v in (row["google"], row["cleartrip"]) if v != ""]
-                row["lowest"] = min(vals) if vals else ""
-                if not vals:
+                same = lambda r: r["flight"] == t["flight"] and r["dep"] == t["dep"] and r["arr"] == t["arr"]
+                price = {
+                    "cleartrip": min([r["price_pp"] * pax for r in got.get("cleartrip", []) if same(r)], default=""),
+                    "easemytrip": min([r["price_total"] for r in got.get("easemytrip", []) if same(r)], default=""),
+                    "google": min([i["price_total"] for i in got.get("google", [])
+                                   if i["flights"] and i["flights"][0] == t["flight"] and i["dep"] == t["dep"]], default=""),
+                }
+                row = {"date": today, "trip_id": t["id"], **price, "note": "; ".join(notes)}
+                priced = [(price[s], s) for s in SOURCES if price[s] != ""]
+                row["lowest"], row["best"] = (priced and (min(priced)[0], LABEL[min(priced)[1]])) or ("", "")
+                if not priced:
                     row["note"] = (row["note"] + "; " if row["note"] else "") + "flight not found today"
                 new_rows[t["id"]] = row
         browser.close()
@@ -69,11 +62,11 @@ def main():
     for tid, row in new_rows.items():  # a second run on the same day keeps prices found earlier
         old = next((r for r in rows if r["date"] == today and r["trip_id"] == tid), None)
         if old:
-            for k in ("google", "cleartrip"):
+            for k in SOURCES:
                 if row[k] == "" and old.get(k):
                     row[k] = int(old[k])
-            vals = [int(v) for v in (row["google"], row["cleartrip"]) if v != ""]
-            row["lowest"] = min(vals) if vals else ""
+            priced = [(int(row[s]), s) for s in SOURCES if row[s] != ""]
+            row["lowest"], row["best"] = (priced and (min(priced)[0], LABEL[min(priced)[1]])) or ("", "")
     rows = [r for r in rows if not (r["date"] == today and r["trip_id"] in new_rows)]
     rows += list(new_rows.values())
     rows.sort(key=lambda r: (r["date"], r["trip_id"]))

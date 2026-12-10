@@ -1,0 +1,42 @@
+{
+ "cleartrip": {
+  "status": "ok",
+  "http": 200,
+  "secs": 4,
+  "snippet": "Akasa Air\n\n₹8,213\n\nShow 1 more airline\n\nTIMINGS\n\nClear\n\nTaking off from Bengaluru\n\nEarly morning\n\n12 AM - 8 AM\n\nMorning\n\n8 AM - 12 PM\n\nAfternoon\n\n12 PM - 4 PM\n\nEvening\n\n4 PM - 8 PM\n\nNight\n\n8 PM - 12 AM\n\nLanding in Bagdogra\n\nMorning\n\n8 AM - 12 PM\n\nAft"
+ },
+ "easemytrip": {
+  "status": "ok",
+  "http": 200,
+  "secs": 7,
+  "snippet": "QP-1323\n\n05:35\n\nBengaluru\n02h 55m\nNon-stop\n08:30\n\nBagdogra\n 16,426\nAvg  8,213\n+ More Fare\nBOOK NOW\nLock Price ₹\n1972\nBOOKNOW: Get extra Rs.440 instant discount on this flight\nMore Fare Options Available\n✖\nBengaluru - Bagdogra AkasaAir • Wed-27Jan2027"
+ },
+ "yatra": {
+  "status": "error",
+  "error": "Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://flight.yatra.com/air-search-ui/dom2/trigger?type=O&viewName=normal&flexi=0&noOfSegments=1&origin=BLR&originCountry=IN&destination=IXB&destinationCou"
+ },
+ "kayak": {
+  "status": "timeout",
+  "http": 200,
+  "secs": 91,
+  "snippet": "Skip to main content\nINR\nSign in\nFlights\nStays\nCar Rental\nFlight+Hotel\nPlan with AI\nExplore\nDirect\nBest Time to Travel\nWishlists\nTrips\nFeedback\nSecurity Check:\n\nPlease confirm that you are a real KAYAK user.\n\nContinue\n\nTop International Flight Routes.\n\nCheap flights, hotels, hire cars and travel dea"
+ },
+ "ixigo": {
+  "status": "blocked",
+  "http": 403,
+  "secs": 90,
+  "snippet": "Oops...too many requests!\n\nWe're experiencing a high volume of requests at the moment. Please try again in sometime.\n\n\n\nHome Page"
+ },
+ "akasa": {
+  "status": "timeout",
+  "http": 403,
+  "secs": 90,
+  "snippet": "403 ERROR\nThe request could not be satisfied.\nRequest blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner.\nIf you provide content to customers through CloudFront, "
+ },
+ "google": {
+  "status": "ok",
+  "http": 200,
+  "secs": 3,
+  "snippet": "Akasa Air\n2 hr 55 min\nBLR–IXB\nNonstop\n267 kg CO2e\n-23% emissions\n₹17,126\nAvoids as much CO2e as 4,870 trees absorb in a day\n7:30 AM\n – \n12:15 PM\nIndiGo\n4 hr 45 min\nBLR–IXB\n1 stop\n1 hr 5 min HYD\n318 kg CO2e\n-8% emissions\n₹17,464\n5:45 AM\n – \n8:40 AM\nIn"
+ }
+}

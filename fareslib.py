@@ -110,10 +110,10 @@ async () => {
   await sleep(1500);
   return [...document.querySelectorAll('li')]
     .map(li => li.innerText)
-    .filter(t => /₹[\d,]+/.test(t) && /(?<![A-Z0-9])(?:[A-Z]{2}|[A-Z]\d|\d[A-Z]) \d{2,4}\b/.test(t))
+    .filter(t => /₹[\d,]+/.test(t) && /(?<![A-Z0-9])(?:[A-Z]{2}|[A-Z]\d|\d[A-Z]) \d{2,4}(?!\d)/.test(t))
     .map(t => ({
       price: (t.match(/₹[\d,]+/) || [''])[0],
-      flights: [...new Set(t.match(/(?<![A-Z0-9])(?:[A-Z]{2}|[A-Z]\d|\d[A-Z]) \d{2,4}\b/g) || [])],
+      flights: [...new Set(t.match(/(?<![A-Z0-9])(?:[A-Z]{2}|[A-Z]\d|\d[A-Z]) \d{2,4}(?!\d)/g) || [])],
       dep: (t.match(/\d{1,2}:\d\d\s?[AP]M/) || [''])[0]
     }));
 }

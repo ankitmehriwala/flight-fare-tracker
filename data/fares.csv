@@ -1,2 +1,2 @@
 date,qp_lowest,qp_google,qp_cleartrip,qp_ixigo,e6439_lowest,e6439_cleartrip,e6439_ixigo,e6439_google,e6439_indigo,note
-2026-12-10,15526,15526,16426,16426,17698,17698,18710,,17698,Baseline checked manually
+2026-12-10,16426,,16426,,17698,17698,,,,Google IXB: passenger count not confirmed; Google IXB: Cheapest tab missing; ixigo IXB: QP1323 not found; Google PXN failed: TimeoutError; ixigo PXN: 6E6439 not found

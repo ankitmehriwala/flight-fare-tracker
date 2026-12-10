@@ -1,0 +1,8 @@
+[
+ {"id": "t1", "from": "BLR", "to": "IXB", "date": "2027-01-27", "adults": 1, "children": 1, "infants": 0,
+  "airline": "Akasa Air", "flight": "QP-1323", "dep": "05:35", "arr": "08:30", "duration": "2h 55m",
+  "stops": "Non-stop", "legs": ["QP-1323"], "added": "2026-12-10"},
+ {"id": "t2", "from": "BLR", "to": "PXN", "date": "2027-01-27", "adults": 1, "children": 1, "infants": 0,
+  "airline": "IndiGo", "flight": "6E-6439", "dep": "06:15", "arr": "11:25", "duration": "5h 10m",
+  "stops": "1 stop", "legs": ["6E-6439", "6E-7924"], "added": "2026-12-10"}
+]

@@ -1,0 +1,110 @@
+{
+ "id": "stest5",
+ "request": {
+  "id": "stest5",
+  "from": "BLR",
+  "to": "PXN",
+  "date": "2027-01-27",
+  "adults": 1,
+  "children": 1,
+  "infants": 0
+ },
+ "searched_at": "2026-12-10T13:05:02+05:30",
+ "count": 5,
+ "flights": [
+  {
+   "key": "6E-6439|06:15|11:25",
+   "airline": "IndiGo",
+   "flight": "6E-6439",
+   "dep": "06:15",
+   "arr": "11:25",
+   "duration": "5h 10m",
+   "stops": "1 stop",
+   "legs": [
+    "6E-6439"
+   ],
+   "cleartrip": 17698,
+   "easemytrip": 17698,
+   "google": null,
+   "lowest": 17698,
+   "best": "Cleartrip",
+   "sources": 2
+  },
+  {
+   "key": "6E-227|04:55|11:25",
+   "airline": "IndiGo",
+   "flight": "6E-227",
+   "dep": "04:55",
+   "arr": "11:25",
+   "duration": "6h 30m",
+   "stops": "1 stop",
+   "legs": [
+    "6E-227"
+   ],
+   "cleartrip": 19168,
+   "easemytrip": 19168,
+   "google": null,
+   "lowest": 19168,
+   "best": "Cleartrip",
+   "sources": 2
+  },
+  {
+   "key": "6E-312|09:15|14:55",
+   "airline": "IndiGo",
+   "flight": "6E-312",
+   "dep": "09:15",
+   "arr": "14:55",
+   "duration": "5h 40m",
+   "stops": "1 stop",
+   "legs": [
+    "6E-312",
+    "6E-5935"
+   ],
+   "cleartrip": 22398,
+   "easemytrip": 23152,
+   "google": 22188,
+   "lowest": 22188,
+   "best": "Google Flights",
+   "sources": 3
+  },
+  {
+   "key": "6E-537|10:15|14:55",
+   "airline": "IndiGo",
+   "flight": "6E-537",
+   "dep": "10:15",
+   "arr": "14:55",
+   "duration": "4h 40m",
+   "stops": "1 stop",
+   "legs": [
+    "6E-537",
+    "6E-5935"
+   ],
+   "cleartrip": 22398,
+   "easemytrip": 23152,
+   "google": 23570,
+   "lowest": 22398,
+   "best": "Cleartrip",
+   "sources": 3
+  },
+  {
+   "key": "6E-484|07:30|14:55",
+   "airline": "IndiGo",
+   "flight": "6E-484",
+   "dep": "07:30",
+   "arr": "14:55",
+   "duration": "7h 25m",
+   "stops": "1 stop",
+   "legs": [
+    "6E-484"
+   ],
+   "cleartrip": 23060,
+   "easemytrip": 23882,
+   "google": null,
+   "lowest": 23060,
+   "best": "Cleartrip",
+   "sources": 2
+  }
+ ],
+ "notes": [],
+ "price_basis": "Total for 2 paying passenger(s), lowest of Cleartrip, EaseMyTrip and Google Flights; Cleartrip totals are its per-adult fare x passengers; infant fees not included"
+}

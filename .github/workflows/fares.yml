@@ -2,7 +2,7 @@ name: Daily fare check
 
 on:
   schedule:
-    - cron: "30 3 * * *"   # 09:00 IST every day (GitHub may start it up to ~30 min late)
+    - cron: "0 2 * * *"    # 07:30 IST every day, ready before the 9 AM message (GitHub may start it late)
   workflow_dispatch:        # lets you run it by hand from the Actions tab
 
 permissions:

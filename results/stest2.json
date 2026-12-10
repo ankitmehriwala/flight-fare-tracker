@@ -1,0 +1,963 @@
+{
+ "id": "stest2",
+ "request": {
+  "id": "stest2",
+  "from": "BLR",
+  "to": "IXB",
+  "date": "2027-01-27",
+  "adults": 1,
+  "children": 1,
+  "infants": 0
+ },
+ "searched_at": "2026-12-10T12:27:12+05:30",
+ "count": 63,
+ "flights": [
+  {
+   "key": "QP-1323|05:35|08:30",
+   "airline": "Akasa Air",
+   "flight": "QP-1323",
+   "dep": "05:35",
+   "arr": "08:30",
+   "duration": "2h 55m",
+   "stops": "Non-stop",
+   "cleartrip": 16426,
+   "google": null,
+   "legs": [
+    "QP-1323"
+   ],
+   "lowest": 16426
+  },
+  {
+   "key": "IX-2892|12:45|15:45",
+   "airline": "Air India Express",
+   "flight": "IX-2892",
+   "dep": "12:45",
+   "arr": "15:45",
+   "duration": "3h",
+   "stops": "Non-stop",
+   "cleartrip": 17310,
+   "google": null,
+   "legs": [
+    "IX-2892"
+   ],
+   "lowest": 17310
+  },
+  {
+   "key": "IX-1407|10:05|13:05",
+   "airline": "Air India Express",
+   "flight": "IX-1407",
+   "dep": "10:05",
+   "arr": "13:05",
+   "duration": "3h",
+   "stops": "Non-stop",
+   "cleartrip": 17620,
+   "google": null,
+   "legs": [
+    "IX-1407"
+   ],
+   "lowest": 17620
+  },
+  {
+   "key": "6E-484|07:30|12:15",
+   "airline": "IndiGo",
+   "flight": "6E-484",
+   "dep": "07:30",
+   "arr": "12:15",
+   "duration": "4h 45m",
+   "stops": "1 stop",
+   "cleartrip": 17664,
+   "google": null,
+   "legs": [
+    "6E-484"
+   ],
+   "lowest": 17664
+  },
+  {
+   "key": "6E-443|05:45|08:40",
+   "airline": "IndiGo",
+   "flight": "6E-443",
+   "dep": "05:45",
+   "arr": "08:40",
+   "duration": "2h 55m",
+   "stops": "Non-stop",
+   "cleartrip": 17920,
+   "google": null,
+   "legs": [
+    "6E-443"
+   ],
+   "lowest": 17920
+  },
+  {
+   "key": "IX-2881|06:10|14:40",
+   "airline": "Air India Express",
+   "flight": "IX-2881",
+   "dep": "06:10",
+   "arr": "14:40",
+   "duration": "8h 30m",
+   "stops": "2 stops",
+   "cleartrip": 18710,
+   "google": null,
+   "legs": [
+    "IX-2881"
+   ],
+   "lowest": 18710
+  },
+  {
+   "key": "IX-2786|07:35|14:00",
+   "airline": "Air India Express",
+   "flight": "IX-2786",
+   "dep": "07:35",
+   "arr": "14:00",
+   "duration": "6h 25m",
+   "stops": "2 stops",
+   "cleartrip": 18910,
+   "google": null,
+   "legs": [
+    "IX-2786"
+   ],
+   "lowest": 18910
+  },
+  {
+   "key": "IX-1131|07:00|14:00",
+   "airline": "Air India Express",
+   "flight": "IX-1131",
+   "dep": "07:00",
+   "arr": "14:00",
+   "duration": "7h",
+   "stops": "1 stop",
+   "cleartrip": 18910,
+   "google": null,
+   "legs": [
+    "IX-1131"
+   ],
+   "lowest": 18910
+  },
+  {
+   "key": "IX-2018|05:50|13:30",
+   "airline": "Air India Express",
+   "flight": "IX-2018",
+   "dep": "05:50",
+   "arr": "13:30",
+   "duration": "7h 40m",
+   "stops": "1 stop",
+   "cleartrip": 18910,
+   "google": null,
+   "legs": [
+    "IX-2018"
+   ],
+   "lowest": 18910
+  },
+  {
+   "key": "IX-1131|07:00|17:05",
+   "airline": "Air India Express",
+   "flight": "IX-1131",
+   "dep": "07:00",
+   "arr": "17:05",
+   "duration": "10h 5m",
+   "stops": "1 stop",
+   "cleartrip": 18910,
+   "google": null,
+   "legs": [
+    "IX-1131"
+   ],
+   "lowest": 18910
+  },
+  {
+   "key": "6E-6269|07:10|12:25",
+   "airline": "IndiGo",
+   "flight": "6E-6269",
+   "dep": "07:10",
+   "arr": "12:25",
+   "duration": "5h 15m",
+   "stops": "1 stop",
+   "cleartrip": 19548,
+   "google": null,
+   "legs": [
+    "6E-6269"
+   ],
+   "lowest": 19548
+  },
+  {
+   "key": "6E-6439|06:15|18:00",
+   "airline": "IndiGo",
+   "flight": "6E-6439",
+   "dep": "06:15",
+   "arr": "18:00",
+   "duration": "11h 45m",
+   "stops": "1 stop",
+   "cleartrip": 19548,
+   "google": null,
+   "legs": [
+    "6E-6439"
+   ],
+   "lowest": 19548
+  },
+  {
+   "key": "AI-2406|11:00|18:10",
+   "airline": "Air India",
+   "flight": "AI-2406",
+   "dep": "11:00",
+   "arr": "18:10",
+   "duration": "7h 10m",
+   "stops": "1 stop",
+   "cleartrip": 20480,
+   "google": null,
+   "legs": [
+    "AI-2406"
+   ],
+   "lowest": 20480
+  },
+  {
+   "key": "AI-2804|10:00|18:10",
+   "airline": "Air India",
+   "flight": "AI-2804",
+   "dep": "10:00",
+   "arr": "18:10",
+   "duration": "8h 10m",
+   "stops": "1 stop",
+   "cleartrip": 20480,
+   "google": null,
+   "legs": [
+    "AI-2804"
+   ],
+   "lowest": 20480
+  },
+  {
+   "key": "AI-2406|11:00|19:15",
+   "airline": "Air India",
+   "flight": "AI-2406",
+   "dep": "11:00",
+   "arr": "19:15",
+   "duration": "8h 15m",
+   "stops": "1 stop",
+   "cleartrip": 20480,
+   "google": null,
+   "legs": [
+    "AI-2406"
+   ],
+   "lowest": 20480
+  },
+  {
+   "key": "AI-2804|10:00|19:15",
+   "airline": "Air India",
+   "flight": "AI-2804",
+   "dep": "10:00",
+   "arr": "19:15",
+   "duration": "9h 15m",
+   "stops": "1 stop",
+   "cleartrip": 20480,
+   "google": null,
+   "legs": [
+    "AI-2804"
+   ],
+   "lowest": 20480
+  },
+  {
+   "key": "AI-2868|08:05|18:10",
+   "airline": "Air India",
+   "flight": "AI-2868",
+   "dep": "08:05",
+   "arr": "18:10",
+   "duration": "10h 5m",
+   "stops": "1 stop",
+   "cleartrip": 20480,
+   "google": null,
+   "legs": [
+    "AI-2868"
+   ],
+   "lowest": 20480
+  },
+  {
+   "key": "AI-2654|07:00|18:10",
+   "airline": "Air India",
+   "flight": "AI-2654",
+   "dep": "07:00",
+   "arr": "18:10",
+   "duration": "11h 10m",
+   "stops": "1 stop",
+   "cleartrip": 20480,
+   "google": null,
+   "legs": [
+    "AI-2654"
+   ],
+   "lowest": 20480
+  },
+  {
+   "key": "AI-2868|08:05|19:15",
+   "airline": "Air India",
+   "flight": "AI-2868",
+   "dep": "08:05",
+   "arr": "19:15",
+   "duration": "11h 10m",
+   "stops": "1 stop",
+   "cleartrip": 20480,
+   "google": null,
+   "legs": [
+    "AI-2868"
+   ],
+   "lowest": 20480
+  },
+  {
+   "key": "AI-2810|06:00|18:10",
+   "airline": "Air India",
+   "flight": "AI-2810",
+   "dep": "06:00",
+   "arr": "18:10",
+   "duration": "12h 10m",
+   "stops": "1 stop",
+   "cleartrip": 20480,
+   "google": null,
+   "legs": [
+    "AI-2810"
+   ],
+   "lowest": 20480
+  },
+  {
+   "key": "AI-2654|07:00|19:15",
+   "airline": "Air India",
+   "flight": "AI-2654",
+   "dep": "07:00",
+   "arr": "19:15",
+   "duration": "12h 15m",
+   "stops": "1 stop",
+   "cleartrip": 20480,
+   "google": null,
+   "legs": [
+    "AI-2654"
+   ],
+   "lowest": 20480
+  },
+  {
+   "key": "AI-2516|05:00|18:10",
+   "airline": "Air India",
+   "flight": "AI-2516",
+   "dep": "05:00",
+   "arr": "18:10",
+   "duration": "13h 10m",
+   "stops": "1 stop",
+   "cleartrip": 20480,
+   "google": null,
+   "legs": [
+    "AI-2516"
+   ],
+   "lowest": 20480
+  },
+  {
+   "key": "AI-2810|06:00|19:15",
+   "airline": "Air India",
+   "flight": "AI-2810",
+   "dep": "06:00",
+   "arr": "19:15",
+   "duration": "13h 15m",
+   "stops": "1 stop",
+   "cleartrip": 20480,
+   "google": null,
+   "legs": [
+    "AI-2810"
+   ],
+   "lowest": 20480
+  },
+  {
+   "key": "AI-2516|05:00|19:15",
+   "airline": "Air India",
+   "flight": "AI-2516",
+   "dep": "05:00",
+   "arr": "19:15",
+   "duration": "14h 15m",
+   "stops": "1 stop",
+   "cleartrip": 20480,
+   "google": null,
+   "legs": [
+    "AI-2516"
+   ],
+   "lowest": 20480
+  },
+  {
+   "key": "AI-2802|21:00|13:20",
+   "airline": "Air India",
+   "flight": "AI-2802",
+   "dep": "21:00",
+   "arr": "13:20",
+   "duration": "16h 20m",
+   "stops": "1 stop",
+   "cleartrip": 20480,
+   "google": null,
+   "legs": [
+    "AI-2802"
+   ],
+   "lowest": 20480
+  },
+  {
+   "key": "6E-442|08:25|14:10",
+   "airline": "IndiGo",
+   "flight": "6E-442",
+   "dep": "08:25",
+   "arr": "14:10",
+   "duration": "5h 45m",
+   "stops": "1 stop",
+   "cleartrip": 21070,
+   "google": null,
+   "legs": [
+    "6E-442"
+   ],
+   "lowest": 21070
+  },
+  {
+   "key": "6E-6439|06:15|14:10",
+   "airline": "IndiGo",
+   "flight": "6E-6439",
+   "dep": "06:15",
+   "arr": "14:10",
+   "duration": "7h 55m",
+   "stops": "1 stop",
+   "cleartrip": 21070,
+   "google": null,
+   "legs": [
+    "6E-6439"
+   ],
+   "lowest": 21070
+  },
+  {
+   "key": "6E-227|04:55|14:10",
+   "airline": "IndiGo",
+   "flight": "6E-227",
+   "dep": "04:55",
+   "arr": "14:10",
+   "duration": "9h 15m",
+   "stops": "1 stop",
+   "cleartrip": 21070,
+   "google": null,
+   "legs": [
+    "6E-227"
+   ],
+   "lowest": 21070
+  },
+  {
+   "key": "6E-442|08:25|18:00",
+   "airline": "IndiGo",
+   "flight": "6E-442",
+   "dep": "08:25",
+   "arr": "18:00",
+   "duration": "9h 35m",
+   "stops": "1 stop",
+   "cleartrip": 21070,
+   "google": null,
+   "legs": [
+    "6E-442"
+   ],
+   "lowest": 21070
+  },
+  {
+   "key": "AI-2810|06:00|13:20",
+   "airline": "Air India",
+   "flight": "AI-2810",
+   "dep": "06:00",
+   "arr": "13:20",
+   "duration": "7h 20m",
+   "stops": "1 stop",
+   "cleartrip": 21748,
+   "google": null,
+   "legs": [
+    "AI-2810"
+   ],
+   "lowest": 21748
+  },
+  {
+   "key": "AI-2516|05:00|13:20",
+   "airline": "Air India",
+   "flight": "AI-2516",
+   "dep": "05:00",
+   "arr": "13:20",
+   "duration": "8h 20m",
+   "stops": "1 stop",
+   "cleartrip": 21748,
+   "google": null,
+   "legs": [
+    "AI-2516"
+   ],
+   "lowest": 21748
+  },
+  {
+   "key": "AI-2488|22:00|13:20",
+   "airline": "Air India",
+   "flight": "AI-2488",
+   "dep": "22:00",
+   "arr": "13:20",
+   "duration": "15h 20m",
+   "stops": "1 stop",
+   "cleartrip": 21748,
+   "google": null,
+   "legs": [
+    "AI-2488"
+   ],
+   "lowest": 21748
+  },
+  {
+   "key": "AI-2811|05:10|12:35",
+   "airline": "Air India",
+   "flight": "AI-2811",
+   "dep": "05:10",
+   "arr": "12:35",
+   "duration": "7h 25m",
+   "stops": "1 stop",
+   "cleartrip": 22548,
+   "google": null,
+   "legs": [
+    "AI-2811"
+   ],
+   "lowest": 22548
+  },
+  {
+   "key": "6E-6439|06:15|10:50",
+   "airline": "IndiGo",
+   "flight": "6E-6439",
+   "dep": "06:15",
+   "arr": "10:50",
+   "duration": "4h 35m",
+   "stops": "1 stop",
+   "cleartrip": 22742,
+   "google": null,
+   "legs": [
+    "6E-6439"
+   ],
+   "lowest": 22742
+  },
+  {
+   "key": "6E-227|04:55|10:50",
+   "airline": "IndiGo",
+   "flight": "6E-227",
+   "dep": "04:55",
+   "arr": "10:50",
+   "duration": "5h 55m",
+   "stops": "1 stop",
+   "cleartrip": 22742,
+   "google": null,
+   "legs": [
+    "6E-227"
+   ],
+   "lowest": 22742
+  },
+  {
+   "key": "AI-2758|00:15|13:20",
+   "airline": "Air India",
+   "flight": "AI-2758",
+   "dep": "00:15",
+   "arr": "13:20",
+   "duration": "13h 5m",
+   "stops": "1 stop",
+   "cleartrip": 23504,
+   "google": null,
+   "legs": [
+    "AI-2758"
+   ],
+   "lowest": 23504
+  },
+  {
+   "key": "6E-503|09:25|14:10",
+   "airline": "IndiGo",
+   "flight": "6E-503",
+   "dep": "09:25",
+   "arr": "14:10",
+   "duration": "4h 45m",
+   "stops": "1 stop",
+   "cleartrip": 24580,
+   "google": null,
+   "legs": [
+    "6E-503"
+   ],
+   "lowest": 24580
+  },
+  {
+   "key": "6E-236|11:55|18:00",
+   "airline": "IndiGo",
+   "flight": "6E-236",
+   "dep": "11:55",
+   "arr": "18:00",
+   "duration": "6h 5m",
+   "stops": "1 stop",
+   "cleartrip": 24580,
+   "google": null,
+   "legs": [
+    "6E-236"
+   ],
+   "lowest": 24580
+  },
+  {
+   "key": "6E-503|09:25|18:00",
+   "airline": "IndiGo",
+   "flight": "6E-503",
+   "dep": "09:25",
+   "arr": "18:00",
+   "duration": "8h 35m",
+   "stops": "1 stop",
+   "cleartrip": 24580,
+   "google": null,
+   "legs": [
+    "6E-503"
+   ],
+   "lowest": 24580
+  },
+  {
+   "key": "QP-1335|05:10|13:50",
+   "airline": "Akasa Air",
+   "flight": "QP-1335",
+   "dep": "05:10",
+   "arr": "13:50",
+   "duration": "8h 40m",
+   "stops": "1 stop",
+   "cleartrip": 24988,
+   "google": null,
+   "legs": [
+    "QP-1335"
+   ],
+   "lowest": 24988
+  },
+  {
+   "key": "IX-1250|21:50|13:30",
+   "airline": "Air India Express",
+   "flight": "IX-1250",
+   "dep": "21:50",
+   "arr": "13:30",
+   "duration": "15h 40m",
+   "stops": "1 stop",
+   "cleartrip": 25104,
+   "google": null,
+   "legs": [
+    "IX-1250"
+   ],
+   "lowest": 25104
+  },
+  {
+   "key": "IX-1251|08:30|13:30",
+   "airline": "Air India Express",
+   "flight": "IX-1251",
+   "dep": "08:30",
+   "arr": "13:30",
+   "duration": "5h",
+   "stops": "1 stop",
+   "cleartrip": 25406,
+   "google": null,
+   "legs": [
+    "IX-1251"
+   ],
+   "lowest": 25406
+  },
+  {
+   "key": "QP-1335|05:10|11:40",
+   "airline": "Akasa Air",
+   "flight": "QP-1335",
+   "dep": "05:10",
+   "arr": "11:40",
+   "duration": "6h 30m",
+   "stops": "1 stop",
+   "cleartrip": 25494,
+   "google": null,
+   "legs": [
+    "QP-1335"
+   ],
+   "lowest": 25494
+  },
+  {
+   "key": "QP-1331|05:35|13:50",
+   "airline": "Akasa Air",
+   "flight": "QP-1331",
+   "dep": "05:35",
+   "arr": "13:50",
+   "duration": "8h 15m",
+   "stops": "1 stop",
+   "cleartrip": 25760,
+   "google": null,
+   "legs": [
+    "QP-1331"
+   ],
+   "lowest": 25760
+  },
+  {
+   "key": "QP-1301|05:00|15:55",
+   "airline": "Akasa Air",
+   "flight": "QP-1301",
+   "dep": "05:00",
+   "arr": "15:55",
+   "duration": "10h 55m",
+   "stops": "1 stop",
+   "cleartrip": 27110,
+   "google": null,
+   "legs": [
+    "QP-1301"
+   ],
+   "lowest": 27110
+  },
+  {
+   "key": "AI-2642|21:45|12:35",
+   "airline": "Air India",
+   "flight": "AI-2642",
+   "dep": "21:45",
+   "arr": "12:35",
+   "duration": "14h 50m",
+   "stops": "1 stop",
+   "cleartrip": 27266,
+   "google": null,
+   "legs": [
+    "AI-2642"
+   ],
+   "lowest": 27266
+  },
+  {
+   "key": "AI-2850|20:15|12:35",
+   "airline": "Air India",
+   "flight": "AI-2850",
+   "dep": "20:15",
+   "arr": "12:35",
+   "duration": "16h 20m",
+   "stops": "1 stop",
+   "cleartrip": 27266,
+   "google": null,
+   "legs": [
+    "AI-2850"
+   ],
+   "lowest": 27266
+  },
+  {
+   "key": "IX-1260|21:25|13:20",
+   "airline": "Air India Express",
+   "flight": "IX-1260",
+   "dep": "21:25",
+   "arr": "13:20",
+   "duration": "15h 55m",
+   "stops": "1 stop",
+   "cleartrip": 28272,
+   "google": null,
+   "legs": [
+    "IX-1260"
+   ],
+   "lowest": 28272
+  },
+  {
+   "key": "IX-1260|21:25|18:10",
+   "airline": "Air India Express",
+   "flight": "IX-1260",
+   "dep": "21:25",
+   "arr": "18:10",
+   "duration": "20h 45m",
+   "stops": "1 stop",
+   "cleartrip": 28272,
+   "google": null,
+   "legs": [
+    "IX-1260"
+   ],
+   "lowest": 28272
+  },
+  {
+   "key": "IX-1260|21:25|19:15",
+   "airline": "Air India Express",
+   "flight": "IX-1260",
+   "dep": "21:25",
+   "arr": "19:15",
+   "duration": "21h 50m",
+   "stops": "1 stop",
+   "cleartrip": 28272,
+   "google": null,
+   "legs": [
+    "IX-1260"
+   ],
+   "lowest": 28272
+  },
+  {
+   "key": "QP-1823|06:10|15:55",
+   "airline": "Akasa Air",
+   "flight": "QP-1823",
+   "dep": "06:10",
+   "arr": "15:55",
+   "duration": "9h 45m",
+   "stops": "1 stop",
+   "cleartrip": 28366,
+   "google": null,
+   "legs": [
+    "QP-1823"
+   ],
+   "lowest": 28366
+  },
+  {
+   "key": "AI-2758|00:15|09:55",
+   "airline": "Air India",
+   "flight": "AI-2758",
+   "dep": "00:15",
+   "arr": "09:55",
+   "duration": "9h 40m",
+   "stops": "1 stop",
+   "cleartrip": 28774,
+   "google": null,
+   "legs": [
+    "AI-2758"
+   ],
+   "lowest": 28774
+  },
+  {
+   "key": "QP-1341|05:25|10:15",
+   "airline": "Akasa Air",
+   "flight": "QP-1341",
+   "dep": "05:25",
+   "arr": "10:15",
+   "duration": "4h 50m",
+   "stops": "1 stop",
+   "cleartrip": 29840,
+   "google": null,
+   "legs": [
+    "QP-1341"
+   ],
+   "lowest": 29840
+  },
+  {
+   "key": "IX-1040|05:30|18:10",
+   "airline": "Air India Express",
+   "flight": "IX-1040",
+   "dep": "05:30",
+   "arr": "18:10",
+   "duration": "12h 40m",
+   "stops": "1 stop",
+   "cleartrip": 29888,
+   "google": null,
+   "legs": [
+    "IX-1040"
+   ],
+   "lowest": 29888
+  },
+  {
+   "key": "IX-1040|05:30|19:15",
+   "airline": "Air India Express",
+   "flight": "IX-1040",
+   "dep": "05:30",
+   "arr": "19:15",
+   "duration": "13h 45m",
+   "stops": "1 stop",
+   "cleartrip": 29888,
+   "google": null,
+   "legs": [
+    "IX-1040"
+   ],
+   "lowest": 29888
+  },
+  {
+   "key": "IX-1040|05:30|13:20",
+   "airline": "Air India Express",
+   "flight": "IX-1040",
+   "dep": "05:30",
+   "arr": "13:20",
+   "duration": "7h 50m",
+   "stops": "1 stop",
+   "cleartrip": 30684,
+   "google": null,
+   "legs": [
+    "IX-1040"
+   ],
+   "lowest": 30684
+  },
+  {
+   "key": "AI-2610|19:00|12:35",
+   "airline": "Air India",
+   "flight": "AI-2610",
+   "dep": "19:00",
+   "arr": "12:35",
+   "duration": "17h 35m",
+   "stops": "1 stop",
+   "cleartrip": 32116,
+   "google": null,
+   "legs": [
+    "AI-2610"
+   ],
+   "lowest": 32116
+  },
+  {
+   "key": "IX-1260|21:25|09:55",
+   "airline": "Air India Express",
+   "flight": "IX-1260",
+   "dep": "21:25",
+   "arr": "09:55",
+   "duration": "12h 30m",
+   "stops": "1 stop",
+   "cleartrip": 33712,
+   "google": null,
+   "legs": [
+    "IX-1260"
+   ],
+   "lowest": 33712
+  },
+  {
+   "key": "IX-1040|05:30|09:55",
+   "airline": "Air India Express",
+   "flight": "IX-1040",
+   "dep": "05:30",
+   "arr": "09:55",
+   "duration": "28h 25m",
+   "stops": "1 stop",
+   "cleartrip": 35328,
+   "google": null,
+   "legs": [
+    "IX-1040"
+   ],
+   "lowest": 35328
+  },
+  {
+   "key": "IX-2608|21:15|12:00",
+   "airline": "Air India Express",
+   "flight": "IX-2608",
+   "dep": "21:15",
+   "arr": "12:00",
+   "duration": "14h 45m",
+   "stops": "2 stops",
+   "cleartrip": 47710,
+   "google": null,
+   "legs": [
+    "IX-2608"
+   ],
+   "lowest": 47710
+  },
+  {
+   "key": "IX-1260|21:25|12:00",
+   "airline": "Air India Express",
+   "flight": "IX-1260",
+   "dep": "21:25",
+   "arr": "12:00",
+   "duration": "14h 35m",
+   "stops": "1 stop",
+   "cleartrip": 51848,
+   "google": null,
+   "legs": [
+    "IX-1260"
+   ],
+   "lowest": 51848
+  },
+  {
+   "key": "IX-1040|05:30|12:00",
+   "airline": "Air India Express",
+   "flight": "IX-1040",
+   "dep": "05:30",
+   "arr": "12:00",
+   "duration": "6h 30m",
+   "stops": "1 stop",
+   "cleartrip": 53464,
+   "google": null,
+   "legs": [
+    "IX-1040"
+   ],
+   "lowest": 53464
+  },
+  {
+   "key": "AI-2516|05:00|12:00",
+   "airline": "Air India",
+   "flight": "AI-2516",
+   "dep": "05:00",
+   "arr": "12:00",
+   "duration": "7h",
+   "stops": "1 stop",
+   "cleartrip": 59410,
+   "google": null,
+   "legs": [
+    "AI-2516"
+   ],
+   "lowest": 59410
+  }
+ ],
+ "notes": [],
+ "price_basis": "Total for 2 paying passenger(s); infant fees not included"
+}

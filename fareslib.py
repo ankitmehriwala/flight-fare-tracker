@@ -146,5 +146,12 @@ def google_list(page, frm, to, date, adults, children, tag):
     page.wait_for_timeout(3000)
     items = page.evaluate(GF_JS)
     shot(page, f"google_{tag}")
+    try:
+        import json
+        with open(f"debug/google_{tag}_items.json", "w", encoding="utf-8") as f:
+            json.dump({"count": len(items), "items": items[:30],
+                       "li_total": page.evaluate("document.querySelectorAll('li').length")}, f, ensure_ascii=False, indent=1)
+    except Exception:
+        pass
     return [{"flights": [norm_flight(f) for f in i["flights"]], "dep": to24(i["dep"]),
              "price_total": to_int(i["price"])} for i in items if to_int(i["price"])]

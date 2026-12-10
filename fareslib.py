@@ -67,12 +67,16 @@ def cleartrip_list(page, frm, to, date, adults, children, infants, tag):
     d = datetime.strptime(date, "%Y-%m-%d").strftime("%d/%m/%Y")
     url = (f"https://www.cleartrip.com/flights/results?adults={adults}&childs={children}&infants={infants}"
            f"&class=Economy&depart_date={d}&from={frm}&to={to}&intl=n&sd=1")
-    page.goto(url, wait_until="domcontentloaded", timeout=60000)
-    try:
-        page.wait_for_function("() => /₹[\\d,]+\\s*\\n*\\/Adult/.test(document.body.innerText)", timeout=60000)
-    except Exception:
-        shot(page, f"cleartrip_{tag}_timeout")
-        raise
+    for attempt in range(2):  # the results list sometimes renders slowly: wait, then reload once
+        page.goto(url, wait_until="domcontentloaded", timeout=60000)
+        try:
+            page.wait_for_function("() => /₹[\\d,]+\\s*\\n*\\/Adult/.test(document.body.innerText)", timeout=90000)
+            break
+        except Exception:
+            shot(page, f"cleartrip_{tag}_timeout{attempt + 1}")
+            if attempt == 1:
+                raise
+            page.wait_for_timeout(10000)
     page.wait_for_timeout(2500)
     for _ in range(10):  # load lazily rendered results
         page.mouse.wheel(0, 4000)

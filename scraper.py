@@ -84,19 +84,24 @@ async () => {
 def google_cheapest(page, dest):
     url = ("https://www.google.com/travel/flights?q=Flights%20from%20BLR%20to%20" + dest +
            "%20on%20" + TRAVEL_DATE + "%20one%20way%201%20adult%201%20child&curr=INR&hl=en&gl=in")
-    page.goto(url, wait_until="domcontentloaded", timeout=60000)
-    # Consent screen (shown in some regions)
-    for label in ("Reject all", "Accept all"):
-        btn = page.get_by_role("button", name=label)
-        if btn.count():
-            btn.first.click()
-            page.wait_for_timeout(3000)
+    # Google sometimes answers data-centre computers with "Oops, something went wrong":
+    # retry up to 3 times with a pause in between.
+    for attempt in range(3):
+        page.goto(url, wait_until="domcontentloaded", timeout=60000)
+        for label in ("Reject all", "Accept all"):  # consent screen in some regions
+            btn = page.get_by_role("button", name=label)
+            if btn.count():
+                btn.first.click()
+                page.wait_for_timeout(3000)
+                break
+        try:
+            page.wait_for_selector("text=Prices include", timeout=45000)
             break
-    try:
-        page.wait_for_selector("text=Prices include", timeout=45000)
-    except Exception:
-        shot(page, f"google_{dest}_timeout")
-        raise
+        except Exception:
+            shot(page, f"google_{dest}_try{attempt + 1}")
+            if attempt == 2:
+                raise
+            page.wait_for_timeout(20000 * (attempt + 1))
     page.wait_for_timeout(3000)
     data = page.evaluate(GF_JS)
     shot(page, f"google_{dest}")
@@ -257,7 +262,16 @@ def main():
     rows = []
     if os.path.exists(CSV_PATH):
         with open(CSV_PATH, newline="", encoding="utf-8") as f:
-            rows = [r for r in csv.DictReader(f) if r["date"] != TODAY]
+            rows = list(csv.DictReader(f))
+    earlier = next((r for r in rows if r["date"] == TODAY), None)
+    if earlier:  # a second run on the same day keeps prices the first run found
+        for k in FIELDS[1:-1]:
+            if row[k] == "" and earlier.get(k):
+                row[k] = int(earlier[k])
+        for pre in ("qp", "e6439"):
+            vals = [v for k, v in row.items() if k.startswith(pre + "_") and k != pre + "_lowest" and isinstance(v, int)]
+            row[pre + "_lowest"] = min(vals) if vals else ""
+    rows = [r for r in rows if r["date"] != TODAY]
     rows.append(row)
     rows.sort(key=lambda r: r["date"])
     with open(CSV_PATH, "w", newline="", encoding="utf-8") as f:

@@ -52,6 +52,10 @@ async () => {
   const sleep = ms => new Promise(r => setTimeout(r, ms));
   const tab = [...document.querySelectorAll('[role=tab]')].find(t => /Cheapest/.test(t.innerText));
   if (tab) { tab.click(); await sleep(5000); }
+  // Wait until Google has finished checking all booking sites (up to ~90 s)
+  for (let i = 0; i < 45 && /Fetching results|Checking prices from multiple sources/.test(document.body.innerText); i++) {
+    await sleep(2000);
+  }
   const more = [...document.querySelectorAll('button')].find(b => /more flights/i.test(b.innerText));
   if (more) { more.click(); await sleep(4000); }
   for (const b of [...document.querySelectorAll('button')]
@@ -61,7 +65,8 @@ async () => {
   await sleep(1500);
   const body = document.body.innerText;
   return {
-    twoPax: /for 2 passengers/i.test(body),
+    twoPax: /for 2 passengers/i.test(body) || /One way\s*\n\s*2\s*\n/.test(body),
+    stillLoading: /Fetching results/.test(body),
     cheapestTab: !!tab,
     items: [...document.querySelectorAll('li')]
       .map(li => li.innerText)
@@ -97,6 +102,8 @@ def google_cheapest(page, dest):
     shot(page, f"google_{dest}")
     if not data["twoPax"]:
         notes.append(f"Google {dest}: passenger count not confirmed")
+    if data.get("stillLoading"):
+        notes.append(f"Google {dest}: results still loading")
     if not data["cheapestTab"]:
         notes.append(f"Google {dest}: Cheapest tab missing")
     return data["items"]

@@ -29,38 +29,10 @@ Search results
 No results returned.
 Best
 Cheapest
-from ₹17,126
+from ₹17,464
 Top flights
 Ranked based on price and conveniencePrices include required taxes + fees for 2 passengers. Optional charges and bag fees may apply.
 Sorted by top flights
-Departure
-Wed, Jan 27
-267 kg CO2e
--23% emissions
-₹17,126
-Avoids as much CO2e as 4,870 trees absorb in a day
-5:35 AMKempegowda International Airport Bengaluru (BLR)
-Travel time: 2 hr 55 min
-8:30 AMBagdogra Airport (IXB)
-Akasa AirEconomyBoeing 737MAX 8 PassengerQP 1323
-Below average legroom (28 in)
-In-seat USB outlet
-Emissions estimate: 267 kg CO2e
-Contrail warming potential: Low
-Select flight
-Departure
-Wed, Jan 27
-278 kg CO2e
--20% emissions
-₹17,420
-5:45 AMKempegowda International Airport Bengaluru (BLR)
-Travel time: 2 hr 55 min
-8:40 AMBagdogra Airport (IXB)
-IndiGoEconomyAirbus A320neo6E 443
-Below average legroom (28 in)
-Emissions estimate: 278 kg CO2e
-Contrail warming potential: Low
-Select flight
 Departure
 Wed, Jan 27
 318 kg CO2e
@@ -80,6 +52,34 @@ Travel time: 2 hr 25 min
 IndiGoEconomyAirbus A321neo6E 149
 Below average legroom (28 in)
 Emissions estimate: 216 kg CO2e
+Contrail warming potential: Low
+Select flight
+Departure
+Wed, Jan 27
+267 kg CO2e
+-23% emissions
+₹18,210
+Avoids as much CO2e as 4,870 trees absorb in a day
+5:35 AMKempegowda International Airport Bengaluru (BLR)
+Travel time: 2 hr 55 min
+8:30 AMBagdogra Airport (IXB)
+Akasa AirEconomyBoeing 737MAX 8 PassengerQP 1323
+Below average legroom (28 in)
+In-seat USB outlet
+Emissions estimate: 267 kg CO2e
+Contrail warming potential: Low
+Select flight
+Departure
+Wed, Jan 27
+278 kg CO2e
+-20% emissions
+₹19,820
+5:45 AMKempegowda International Airport Bengaluru (BLR)
+Travel time: 2 hr 55 min
+8:40 AMBagdogra Airport (IXB)
+IndiGoEconomyAirbus A320neo6E 443
+Below average legroom (28 in)
+Emissions estimate: 278 kg CO2e
 Contrail warming potential: Low
 Select flight
 Departure
@@ -142,6 +142,27 @@ Departure
 Wed, Jan 27
 332 kg CO2e
 Avg emissions
+₹22,542
+11:55 AMKempegowda International Airport Bengaluru (BLR)
+Travel time: 2 hr 40 min
+2:35 PMNetaji Subhash Chandra Bose International Airport (CCU)
+IndiGoEconomyAirbus A321neo6E 236
+Below average legroom (28 in)
+Emissions estimate: 232 kg CO2e
+Contrail warming potential: Low
+2 hr 10 min layoverKolkata (CCU)
+4:45 PMNetaji Subhash Chandra Bose International Airport (CCU)
+Travel time: 1 hr 15 min
+6:00 PMBagdogra Airport (IXB)
+IndiGoEconomyAirbus A321neo6E 6134
+Below average legroom (28 in)
+Emissions estimate: 100 kg CO2e
+Contrail warming potential: Low
+Select flight
+Departure
+Wed, Jan 27
+332 kg CO2e
+Avg emissions
 ₹24,380
 9:25 AMKempegowda International Airport Bengaluru (BLR)
 Travel time: 2 hr 40 min
@@ -155,27 +176,6 @@ Contrail warming potential: Low
 Travel time: 1 hr 5 min
 2:10 PMBagdogra Airport (IXB)
 IndiGoEconomyAirbus A321neo6E 751
-Below average legroom (28 in)
-Emissions estimate: 100 kg CO2e
-Contrail warming potential: Low
-Select flight
-Departure
-Wed, Jan 27
-332 kg CO2e
-Avg emissions
-₹24,380
-11:55 AMKempegowda International Airport Bengaluru (BLR)
-Travel time: 2 hr 40 min
-2:35 PMNetaji Subhash Chandra Bose International Airport (CCU)
-IndiGoEconomyAirbus A321neo6E 236
-Below average legroom (28 in)
-Emissions estimate: 232 kg CO2e
-Contrail warming potential: Low
-2 hr 10 min layoverKolkata (CCU)
-4:45 PMNetaji Subhash Chandra Bose International Airport (CCU)
-Travel time: 1 hr 15 min
-6:00 PMBagdogra Airport (IXB)
-IndiGoEconomyAirbus A321neo6E 6134
 Below average legroom (28 in)
 Emissions estimate: 100 kg CO2e
 Contrail warming potential: Low

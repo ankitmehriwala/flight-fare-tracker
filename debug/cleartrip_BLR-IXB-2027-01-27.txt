@@ -44,7 +44,7 @@ Clear
 
 Non Stop
 
-₹8,213
+₹8,755
 
 1 Stop
 
@@ -72,11 +72,11 @@ Air India
 
 Air India Express
 
-₹8,655
+₹9,355
 
 Akasa Air
 
-₹8,213
+₹8,755
 
 Show 1 more airline
 
@@ -124,7 +124,7 @@ FLIGHT PRICES
 
 Clear
 
-₹8,213 - ₹29,705
+₹8,755 - ₹29,705
 
 29705
 
@@ -176,13 +176,6 @@ AXISCC
 |
 
 with AXIS Bank Credit Cards
-
-Flat 15% off
-
-CANARACC
-|
-
-with Canara Bank Credit Cards
 
 Flat 12% off
 
@@ -278,67 +271,15 @@ Non-stop
 
 08:30
 
-₹8,213
+₹8,755
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
 Flight Details
-
-Partial Refundable
-
-Air India Express
-
-IX-2892
-
-12:45
-
-3h
-
-Non-stop
-
-15:45
-
-₹8,655
-
-/Adult
-
-Get ₹0 off on total with CANARACC
-
-Book
-
-Flight Details
-
-Partial Refundable
-
-Air India Express
-
-IX-1407
-
-10:05
-
-3h
-
-Non-stop
-
-13:05
-
-₹8,810
-
-/Adult
-
-Get ₹0 off on total with CANARACC
-
-Book
-
-Flight Details
-
-Change dates at just ₹9
-Check your eligibility now
-Login
 
 Partial Refundable
 
@@ -358,31 +299,7 @@ IndiGo
 
 /Adult
 
-Get ₹0 off on total with CANARACC
-
-Book
-
-Flight Details
-
-Partial Refundable
-
-IndiGo
-
-6E-443
-
-05:45
-
-2h 55m
-
-Non-stop
-
-08:40
-
-₹8,960
-
-/Adult
-
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -406,11 +323,15 @@ IX-2881
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
 Flight Details
+
+Change dates at just ₹9
+Check your eligibility now
+Login
 
 Partial Refundable
 
@@ -430,7 +351,7 @@ IX-2786
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -442,9 +363,9 @@ Air India Express
 
 IX-1131
 
-07:00
+07:05
 
-7h
+6h 55m
 
 1 stop
 
@@ -454,7 +375,7 @@ IX-1131
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -478,7 +399,7 @@ IX-2018
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -490,9 +411,9 @@ Air India Express
 
 IX-1131
 
-07:00
+07:05
 
-10h 5m
+10h
 
 1 stop
 
@@ -502,7 +423,7 @@ IX-1131
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -526,7 +447,7 @@ IndiGo
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -550,7 +471,7 @@ IndiGo
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -574,7 +495,7 @@ AI-2406
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -598,7 +519,7 @@ AI-2804
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -622,7 +543,7 @@ AI-2406
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -646,7 +567,7 @@ AI-2804
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -670,7 +591,7 @@ AI-2868
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -694,7 +615,7 @@ AI-2654
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -718,7 +639,7 @@ AI-2868
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -742,7 +663,7 @@ AI-2810
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -766,7 +687,7 @@ AI-2654
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -790,7 +711,7 @@ AI-2516
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -814,7 +735,7 @@ AI-2810
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -838,7 +759,7 @@ AI-2516
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -862,7 +783,55 @@ AI-2802
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
+
+Book
+
+Flight Details
+
+Partial Refundable
+
+Air India Express
+
+IX-1407
+
+10:05
+
+3h
+
+Non-stop
+
+13:05
+
+₹10,421
+
+/Adult
+
+Get ₹0 off on total with CTFKAXIS
+
+Book
+
+Flight Details
+
+Partial Refundable
+
+Air India Express
+
+IX-2892
+
+12:45
+
+3h
+
+Non-stop
+
+15:45
+
+₹10,421
+
+/Adult
+
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -886,7 +855,7 @@ IndiGo
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -910,7 +879,7 @@ IndiGo
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -934,7 +903,7 @@ IndiGo
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -958,7 +927,7 @@ IndiGo
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -966,23 +935,23 @@ Flight Details
 
 Partial Refundable
 
-Air India
+IndiGo
 
-AI-2810
+6E-443
 
-06:00
+05:45
 
-7h 20m
+2h 55m
 
-1 stop
+Non-stop
 
-13:20
+08:40
 
-₹10,874
+₹10,610
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -990,23 +959,23 @@ Flight Details
 
 Partial Refundable
 
-Air India
+Air India Express
 
-AI-2516
+IX-1260
 
-05:00
+21:25
 
-8h 20m
+20h 45m
 
 1 stop
 
-13:20
+18:10
 
-₹10,874
+₹10,955
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -1014,47 +983,23 @@ Flight Details
 
 Partial Refundable
 
-Air India
+Air India Express
 
-AI-2488
+IX-1260
 
-22:00
+21:25
 
-15h 20m
-
-1 stop
-
-13:20
-
-₹10,874
-
-/Adult
-
-Get ₹0 off on total with CANARACC
-
-Book
-
-Flight Details
-
-Partial Refundable
-
-Air India
-
-AI-2811
-
-05:10
-
-7h 25m
+21h 50m
 
 1 stop
 
-12:35
+19:15
 
-₹11,274
+₹10,955
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -1078,7 +1023,7 @@ IndiGo
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -1102,7 +1047,79 @@ IndiGo
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
+
+Book
+
+Flight Details
+
+Partial Refundable
+
+IndiGo
+
+6E-236
+
+11:55
+
+6h 5m
+
+1 stop
+
+18:00
+
+₹11,371
+
+/Adult
+
+Get ₹0 off on total with CTFKAXIS
+
+Book
+
+Flight Details
+
+Partial Refundable
+
+Air India
+
+AI-2810
+
+06:00
+
+7h 20m
+
+1 stop
+
+13:20
+
+₹11,752
+
+/Adult
+
+Get ₹0 off on total with CTFKAXIS
+
+Book
+
+Flight Details
+
+Partial Refundable
+
+Air India
+
+AI-2516
+
+05:00
+
+8h 20m
+
+1 stop
+
+13:20
+
+₹11,752
+
+/Adult
+
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -1126,7 +1143,31 @@ AI-2758
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
+
+Book
+
+Flight Details
+
+Partial Refundable
+
+Air India
+
+AI-2488
+
+22:00
+
+15h 20m
+
+1 stop
+
+13:20
+
+₹11,752
+
+/Adult
+
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -1150,31 +1191,7 @@ IndiGo
 
 /Adult
 
-Get ₹0 off on total with CANARACC
-
-Book
-
-Flight Details
-
-Partial Refundable
-
-IndiGo
-
-6E-236
-
-11:55
-
-6h 5m
-
-1 stop
-
-18:00
-
-₹12,290
-
-/Adult
-
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -1198,7 +1215,55 @@ IndiGo
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
+
+Book
+
+Flight Details
+
+Partial Refundable
+
+Air India
+
+AI-2811
+
+05:10
+
+7h 25m
+
+1 stop
+
+12:35
+
+₹12,303
+
+/Adult
+
+Get ₹0 off on total with CTFKAXIS
+
+Book
+
+Flight Details
+
+Partial Refundable
+
+Akasa Air
+
+QP-1140
+
+06:45
+
+7h 5m
+
+1 stop
+
+13:50
+
+₹12,314
+
+/Adult
+
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -1222,7 +1287,7 @@ QP-1335
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -1246,7 +1311,7 @@ IX-1250
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -1270,7 +1335,7 @@ IX-1251
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -1294,7 +1359,7 @@ QP-1335
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -1318,31 +1383,7 @@ QP-1331
 
 /Adult
 
-Get ₹0 off on total with CANARACC
-
-Book
-
-Flight Details
-
-Partial Refundable
-
-Akasa Air
-
-QP-1301
-
-05:00
-
-10h 55m
-
-1 stop
-
-15:55
-
-₹13,555
-
-/Adult
-
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -1366,7 +1407,7 @@ AI-2642
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -1390,7 +1431,7 @@ AI-2850
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -1410,59 +1451,11 @@ IX-1260
 
 13:20
 
-₹14,136
+₹13,849
 
 /Adult
 
-Get ₹0 off on total with CANARACC
-
-Book
-
-Flight Details
-
-Partial Refundable
-
-Air India Express
-
-IX-1260
-
-21:25
-
-20h 45m
-
-1 stop
-
-18:10
-
-₹14,136
-
-/Adult
-
-Get ₹0 off on total with CANARACC
-
-Book
-
-Flight Details
-
-Partial Refundable
-
-Air India Express
-
-IX-1260
-
-21:25
-
-21h 50m
-
-1 stop
-
-19:15
-
-₹14,136
-
-/Adult
-
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -1486,7 +1479,7 @@ QP-1823
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -1510,7 +1503,7 @@ AI-2758
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -1530,11 +1523,11 @@ QP-1341
 
 10:15
 
-₹14,920
+₹14,465
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -1558,7 +1551,7 @@ IX-1040
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -1582,7 +1575,7 @@ IX-1040
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -1602,11 +1595,11 @@ IX-1040
 
 13:20
 
-₹15,342
+₹15,762
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -1630,7 +1623,7 @@ AI-2610
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -1650,11 +1643,11 @@ IX-1260
 
 09:55
 
-₹16,856
+₹16,569
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -1678,7 +1671,7 @@ IX-1040
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -1702,7 +1695,7 @@ IX-2608
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -1722,11 +1715,11 @@ IX-1260
 
 12:00
 
-₹25,924
+₹25,637
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -1750,7 +1743,7 @@ IX-1040
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -1774,7 +1767,7 @@ AI-2516
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -2194,4 +2187,6 @@ Hotel Sawera Grand
 Meritas Crystal Resort
 The Beatle Hotel
 The Garden Asia Resort
-Virasat Mahal He
+Virasat Mahal Heritage Hotel
+FabHotel Prime Orchard Hospitality
+Hotel A

@@ -221,7 +221,7 @@ Refundable
 Select
 Lock Now
 INDIGOUPFRONT
-31,214
+31,768
 Baggage
 7Kgs Cabin Baggage
 20 Kgs Check-in Baggage
@@ -289,7 +289,7 @@ Refundable
 Selected
 Lock Now
 SAVER
-20,638
+21,198
 Baggage
 7Kgs Cabin Baggage
 15 Kgs Check-in Baggage
@@ -303,7 +303,7 @@ Refundable
 Select
 Lock Now
 INDIGOUPFRONT
-32,608
+33,238
 Baggage
 7Kgs Cabin Baggage
 20 Kgs Check-in Baggage
@@ -317,7 +317,7 @@ Refundable
 Select
 Lock Now
 EMTEXCLUSIVE
-23,920
+24,552
 Baggage
 7Kgs Cabin Baggage
 15 Kgs Check-in Baggage

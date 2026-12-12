@@ -3,3 +3,5 @@ date,trip_id,lowest,best,google,cleartrip,easemytrip,note
 2026-12-10,t2,17698,,,17698,,
 2026-12-11,t1,17510,Cleartrip,18210,17510,17510,
 2026-12-11,t2,17698,Cleartrip,,17698,17698,
+2026-12-12,t1,16960,EaseMyTrip,17660,,16960,Cleartrip failed: TimeoutError
+2026-12-12,t2,17698,EaseMyTrip,,,17698,Cleartrip failed: TimeoutError

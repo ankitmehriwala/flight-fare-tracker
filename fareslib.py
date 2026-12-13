@@ -57,9 +57,9 @@ def to24(t):
 
 
 # ------------------------------------------------------------------ Cleartrip
-CT_RE = re.compile(
-    r"([A-Za-z][A-Za-z .&]{1,30})\n+([A-Z0-9]{2}-\d{1,4})\n+(\d\d:\d\d)\n+(\d+h(?: \d+m)?|\d+m)\n+"
-    r"(Non-stop|\d+ stops?)\n+(\d\d:\d\d)(\n+\+\s?\d+ ?d\w*)?[\s\S]{0,60}?₹([\d,]+)")
+CT_RE = re.compile(  # handles both layouts: "QP-1323 / Non-stop / /Adult" and (from 12 Dec 2026) "QP 1323, ... / city / Non stop / /adult"
+    r"([A-Za-z][A-Za-z .&]{1,30})\n+([A-Z0-9]{2})[- ](\d{1,4})(?:, [^\n]*)?\n+(\d\d:\d\d)\n+(?:[A-Za-z][^\n\d]*\n+)?"
+    r"(\d+h(?: \d+m)?|\d+m)\n+(Non[- ]stop|\d+ stops?)[^\n]*\n+(\d\d:\d\d)([\s\S]{0,80}?)₹([\d,]+)\s*/[Aa]dult")
 
 
 def cleartrip_list(page, frm, to, date, adults, children, infants, tag):
@@ -70,7 +70,7 @@ def cleartrip_list(page, frm, to, date, adults, children, infants, tag):
     for attempt in range(2):  # the results list sometimes renders slowly: wait, then reload once
         page.goto(url, wait_until="domcontentloaded", timeout=60000)
         try:
-            page.wait_for_function("() => /₹[\\d,]+\\s*\\n*\\/Adult/.test(document.body.innerText)", timeout=90000)
+            page.wait_for_function("() => /₹[\\d,]+\\s*\\/adult/i.test(document.body.innerText)", timeout=90000)
             break
         except Exception:
             shot(page, f"cleartrip_{tag}_timeout{attempt + 1}")
@@ -82,16 +82,23 @@ def cleartrip_list(page, frm, to, date, adults, children, infants, tag):
         page.mouse.wheel(0, 4000)
         page.wait_for_timeout(500)
     shot(page, f"cleartrip_{tag}")
+    out = parse_cleartrip(page.inner_text("body"))
+    if not out:
+        raise RuntimeError("Cleartrip page loaded but no flights could be read (layout may have changed)")
+    return out
+
+
+def parse_cleartrip(text):
     out = []
-    for m in CT_RE.finditer(page.inner_text("body")):
+    for m in CT_RE.finditer(text):
         out.append({
             "airline": m.group(1).strip(),
-            "flight": m.group(2),
-            "dep": m.group(3),
-            "duration": m.group(4),
-            "stops": m.group(5),
-            "arr": m.group(6) + (" +1" if m.group(7) else ""),
-            "price_pp": to_int(m.group(8)),
+            "flight": f"{m.group(2)}-{m.group(3)}",
+            "dep": m.group(4),
+            "duration": m.group(5),
+            "stops": "Non-stop" if m.group(6).lower().startswith("non") else m.group(6),
+            "arr": m.group(7) + (" +1" if re.search(r"\+\s?\d+\s?d", m.group(8)) else ""),
+            "price_pp": to_int(m.group(9)),
         })
     return out
 
@@ -141,14 +148,16 @@ def google_list(page, frm, to, date, adults, children, tag):
                 break
         try:
             page.wait_for_selector("text=Prices include", timeout=45000)
+            page.wait_for_timeout(3000)
+            items = page.evaluate(GF_JS)
+            if not items:  # e.g. "Oops, something went wrong" / "No results returned": reload and try again
+                raise RuntimeError("Google Flights returned no results")
             break
         except Exception:
             shot(page, f"google_{tag}_try{attempt + 1}")
             if attempt == 2:
                 raise
             page.wait_for_timeout(20000 * (attempt + 1))
-    page.wait_for_timeout(3000)
-    items = page.evaluate(GF_JS)
     shot(page, f"google_{tag}")
     try:
         import json

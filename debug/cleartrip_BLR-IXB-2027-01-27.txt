@@ -34,9 +34,9 @@ Armed forces
 
 Up to ₹600 off
 
-63
+66
 
-of 63 flights
+of 66 flights
 
 STOPS
 
@@ -44,7 +44,7 @@ Clear
 
 Non Stop
 
-₹8,755
+₹8,480
 
 1 Stop
 
@@ -72,11 +72,11 @@ Air India
 
 Air India Express
 
-₹9,355
+₹8,810
 
 Akasa Air
 
-₹8,755
+₹8,480
 
 Show 1 more airline
 
@@ -124,9 +124,9 @@ FLIGHT PRICES
 
 Clear
 
-₹8,755 - ₹29,705
+₹8,480 - ₹17,664
 
-29705
+17664
 
 DURATION
 
@@ -271,7 +271,83 @@ Non-stop
 
 08:30
 
-₹8,755
+₹8,480
+
+/Adult
+
+Get ₹0 off on total with CTFKAXIS
+
+Book
+
+Flight Details
+
+Partial Refundable
+
+IndiGo
+
+6E-443
+
+05:45
+
+2h 55m
+
+Non-stop
+
+08:40
+
+₹8,655
+
+/Adult
+
+Get ₹0 off on total with CTFKAXIS
+
+Book
+
+Flight Details
+
+Partial Refundable
+
+Air India Express
+
+IX-1407
+
+10:05
+
+3h
+
+Non-stop
+
+13:05
+
+₹8,810
+
+/Adult
+
+Get ₹0 off on total with CTFKAXIS
+
+Book
+
+Flight Details
+
+Change dates at just ₹9
+Check your eligibility now
+Login
+
+Partial Refundable
+
+Air India Express
+
+IX-2892
+
+12:45
+
+3h
+
+Non-stop
+
+15:45
+
+₹8,810
 
 /Adult
 
@@ -307,6 +383,30 @@ Flight Details
 
 Partial Refundable
 
+IndiGo
+
+6E-6269
+
+07:10
+
+5h 15m
+
+1 stop
+
+12:25
+
+₹9,082
+
+/Adult
+
+Get ₹0 off on total with CTFKAXIS
+
+Book
+
+Flight Details
+
+Partial Refundable
+
 Air India Express
 
 IX-2881
@@ -320,34 +420,6 @@ IX-2881
 14:40
 
 ₹9,355
-
-/Adult
-
-Get ₹0 off on total with CTFKAXIS
-
-Book
-
-Flight Details
-
-Change dates at just ₹9
-Check your eligibility now
-Login
-
-Partial Refundable
-
-Air India Express
-
-IX-2786
-
-07:35
-
-6h 25m
-
-2 stops
-
-14:00
-
-₹9,455
 
 /Adult
 
@@ -385,30 +457,6 @@ Partial Refundable
 
 Air India Express
 
-IX-2018
-
-05:50
-
-7h 40m
-
-1 stop
-
-13:30
-
-₹9,455
-
-/Adult
-
-Get ₹0 off on total with CTFKAXIS
-
-Book
-
-Flight Details
-
-Partial Refundable
-
-Air India Express
-
 IX-1131
 
 07:05
@@ -431,43 +479,19 @@ Flight Details
 
 Partial Refundable
 
-IndiGo
+Air India Express
 
-6E-6269
+IX-2018
 
-07:10
+05:50
 
-5h 15m
-
-1 stop
-
-12:25
-
-₹9,774
-
-/Adult
-
-Get ₹0 off on total with CTFKAXIS
-
-Book
-
-Flight Details
-
-Partial Refundable
-
-IndiGo
-
-6E-6439
-
-06:15
-
-11h 45m
+7h 40m
 
 1 stop
 
-18:00
+13:30
 
-₹9,774
+₹9,855
 
 /Adult
 
@@ -767,67 +791,19 @@ Flight Details
 
 Partial Refundable
 
-Air India
-
-AI-2802
-
-21:00
-
-16h 20m
-
-1 stop
-
-13:20
-
-₹10,240
-
-/Adult
-
-Get ₹0 off on total with CTFKAXIS
-
-Book
-
-Flight Details
-
-Partial Refundable
-
 Air India Express
 
-IX-1407
+IX-2786
 
-10:05
+07:35
 
-3h
+6h 25m
 
-Non-stop
+2 stops
 
-13:05
+14:00
 
-₹10,421
-
-/Adult
-
-Get ₹0 off on total with CTFKAXIS
-
-Book
-
-Flight Details
-
-Partial Refundable
-
-Air India Express
-
-IX-2892
-
-12:45
-
-3h
-
-Non-stop
-
-15:45
-
-₹10,421
+₹10,355
 
 /Adult
 
@@ -841,15 +817,15 @@ Partial Refundable
 
 IndiGo
 
-6E-442
+6E-6439
 
-08:25
+06:15
 
-5h 45m
+4h 35m
 
 1 stop
 
-14:10
+10:50
 
 ₹10,535
 
@@ -937,17 +913,17 @@ Partial Refundable
 
 IndiGo
 
-6E-443
+6E-6439
 
-05:45
+06:15
 
-2h 55m
+11h 45m
 
-Non-stop
+1 stop
 
-08:40
+18:00
 
-₹10,610
+₹10,535
 
 /Adult
 
@@ -959,19 +935,19 @@ Flight Details
 
 Partial Refundable
 
-Air India Express
+Air India
 
-IX-1260
+AI-2810
 
-21:25
+06:00
 
-20h 45m
+7h 20m
 
 1 stop
 
-18:10
+13:20
 
-₹10,955
+₹10,874
 
 /Adult
 
@@ -983,19 +959,91 @@ Flight Details
 
 Partial Refundable
 
-Air India Express
+Air India
 
-IX-1260
+AI-2516
 
-21:25
+05:00
 
-21h 50m
+8h 20m
 
 1 stop
 
-19:15
+13:20
 
-₹10,955
+₹10,874
+
+/Adult
+
+Get ₹0 off on total with CTFKAXIS
+
+Book
+
+Flight Details
+
+Partial Refundable
+
+Air India
+
+AI-2758
+
+00:15
+
+13h 5m
+
+1 stop
+
+13:20
+
+₹10,874
+
+/Adult
+
+Get ₹0 off on total with CTFKAXIS
+
+Book
+
+Flight Details
+
+Partial Refundable
+
+Air India
+
+AI-2802
+
+21:00
+
+16h 20m
+
+1 stop
+
+13:20
+
+₹10,874
+
+/Adult
+
+Get ₹0 off on total with CTFKAXIS
+
+Book
+
+Flight Details
+
+Partial Refundable
+
+Air India
+
+AI-2811
+
+05:10
+
+7h 25m
+
+1 stop
+
+12:35
+
+₹11,274
 
 /Adult
 
@@ -1009,15 +1057,15 @@ Partial Refundable
 
 IndiGo
 
-6E-6439
+6E-442
 
-06:15
+08:25
 
-4h 35m
+5h 45m
 
 1 stop
 
-10:50
+14:10
 
 ₹11,371
 
@@ -1079,91 +1127,19 @@ Flight Details
 
 Partial Refundable
 
-Air India
+Air India Express
 
-AI-2810
+IX-2608
 
-06:00
+21:15
 
-7h 20m
+14h 45m
 
-1 stop
+2 stops
 
-13:20
+12:00
 
-₹11,752
-
-/Adult
-
-Get ₹0 off on total with CTFKAXIS
-
-Book
-
-Flight Details
-
-Partial Refundable
-
-Air India
-
-AI-2516
-
-05:00
-
-8h 20m
-
-1 stop
-
-13:20
-
-₹11,752
-
-/Adult
-
-Get ₹0 off on total with CTFKAXIS
-
-Book
-
-Flight Details
-
-Partial Refundable
-
-Air India
-
-AI-2758
-
-00:15
-
-13h 5m
-
-1 stop
-
-13:20
-
-₹11,752
-
-/Adult
-
-Get ₹0 off on total with CTFKAXIS
-
-Book
-
-Flight Details
-
-Partial Refundable
-
-Air India
-
-AI-2488
-
-22:00
-
-15h 20m
-
-1 stop
-
-13:20
-
-₹11,752
+₹11,755
 
 /Adult
 
@@ -1223,30 +1199,6 @@ Flight Details
 
 Partial Refundable
 
-Air India
-
-AI-2811
-
-05:10
-
-7h 25m
-
-1 stop
-
-12:35
-
-₹12,303
-
-/Adult
-
-Get ₹0 off on total with CTFKAXIS
-
-Book
-
-Flight Details
-
-Partial Refundable
-
 Akasa Air
 
 QP-1140
@@ -1273,6 +1225,30 @@ Partial Refundable
 
 Akasa Air
 
+QP-1331
+
+05:35
+
+8h 15m
+
+1 stop
+
+13:50
+
+₹12,683
+
+/Adult
+
+Get ₹0 off on total with CTFKAXIS
+
+Book
+
+Flight Details
+
+Partial Refundable
+
+Akasa Air
+
 QP-1335
 
 05:10
@@ -1283,7 +1259,7 @@ QP-1335
 
 13:50
 
-₹12,494
+₹12,880
 
 /Adult
 
@@ -1307,31 +1283,7 @@ IX-1250
 
 13:30
 
-₹12,552
-
-/Adult
-
-Get ₹0 off on total with CTFKAXIS
-
-Book
-
-Flight Details
-
-Partial Refundable
-
-Air India Express
-
-IX-1251
-
-08:30
-
-5h
-
-1 stop
-
-13:30
-
-₹12,703
+₹12,912
 
 /Adult
 
@@ -1355,31 +1307,7 @@ QP-1335
 
 11:40
 
-₹12,747
-
-/Adult
-
-Get ₹0 off on total with CTFKAXIS
-
-Book
-
-Flight Details
-
-Partial Refundable
-
-Akasa Air
-
-QP-1331
-
-05:35
-
-8h 15m
-
-1 stop
-
-13:50
-
-₹12,880
+₹13,133
 
 /Adult
 
@@ -1441,17 +1369,17 @@ Partial Refundable
 
 Air India Express
 
-IX-1260
+IX-1251
 
-21:25
+08:30
 
-15h 55m
+5h
 
 1 stop
 
-13:20
+13:30
 
-₹13,849
+₹13,803
 
 /Adult
 
@@ -1463,19 +1391,91 @@ Flight Details
 
 Partial Refundable
 
-Akasa Air
+Air India Express
 
-QP-1823
+IX-1260
 
-06:10
+21:25
 
-9h 45m
+15h 55m
 
 1 stop
 
-15:55
+13:20
 
-₹14,183
+₹14,136
+
+/Adult
+
+Get ₹0 off on total with CTFKAXIS
+
+Book
+
+Flight Details
+
+Partial Refundable
+
+Air India Express
+
+IX-1260
+
+21:25
+
+20h 45m
+
+1 stop
+
+18:10
+
+₹14,136
+
+/Adult
+
+Get ₹0 off on total with CTFKAXIS
+
+Book
+
+Flight Details
+
+Partial Refundable
+
+Air India Express
+
+IX-1260
+
+21:25
+
+21h 50m
+
+1 stop
+
+19:15
+
+₹14,136
+
+/Adult
+
+Get ₹0 off on total with CTFKAXIS
+
+Book
+
+Flight Details
+
+Partial Refundable
+
+Air India
+
+AI-2516
+
+05:00
+
+7h
+
+1 stop
+
+12:00
+
+₹14,387
 
 /Adult
 
@@ -1498,6 +1498,30 @@ AI-2758
 1 stop
 
 09:55
+
+₹14,387
+
+/Adult
+
+Get ₹0 off on total with CTFKAXIS
+
+Book
+
+Flight Details
+
+Partial Refundable
+
+Air India
+
+AI-2758
+
+00:15
+
+11h 45m
+
+1 stop
+
+12:00
 
 ₹14,387
 
@@ -1583,6 +1607,30 @@ Flight Details
 
 Partial Refundable
 
+Akasa Air
+
+QP-1823
+
+06:10
+
+9h 45m
+
+1 stop
+
+15:55
+
+₹15,151
+
+/Adult
+
+Get ₹0 off on total with CTFKAXIS
+
+Book
+
+Flight Details
+
+Partial Refundable
+
 Air India Express
 
 IX-1040
@@ -1595,7 +1643,7 @@ IX-1040
 
 13:20
 
-₹15,762
+₹15,342
 
 /Adult
 
@@ -1631,6 +1679,126 @@ Flight Details
 
 Partial Refundable
 
+Air India
+
+AI-2488
+
+22:00
+
+14h
+
+1 stop
+
+12:00
+
+₹16,153
+
+/Adult
+
+Get ₹0 off on total with CTFKAXIS
+
+Book
+
+Flight Details
+
+Partial Refundable
+
+Air India
+
+AI-2802
+
+21:00
+
+15h
+
+1 stop
+
+12:00
+
+₹16,153
+
+/Adult
+
+Get ₹0 off on total with CTFKAXIS
+
+Book
+
+Flight Details
+
+Partial Refundable
+
+Air India
+
+AI-2818
+
+19:30
+
+16h 30m
+
+1 stop
+
+12:00
+
+₹16,153
+
+/Adult
+
+Get ₹0 off on total with CTFKAXIS
+
+Book
+
+Flight Details
+
+Partial Refundable
+
+Air India Express
+
+IX-1260
+
+21:25
+
+14h 35m
+
+1 stop
+
+12:00
+
+₹16,403
+
+/Adult
+
+Get ₹0 off on total with CTFKAXIS
+
+Book
+
+Flight Details
+
+Partial Refundable
+
+Air India Express
+
+IX-1040
+
+05:30
+
+6h 30m
+
+1 stop
+
+12:00
+
+₹16,632
+
+/Adult
+
+Get ₹0 off on total with CTFKAXIS
+
+Book
+
+Flight Details
+
+Partial Refundable
+
 Air India Express
 
 IX-1260
@@ -1643,7 +1811,7 @@ IX-1260
 
 09:55
 
-₹16,569
+₹16,856
 
 /Adult
 
@@ -1668,102 +1836,6 @@ IX-1040
 09:55
 
 ₹17,664
-
-/Adult
-
-Get ₹0 off on total with CTFKAXIS
-
-Book
-
-Flight Details
-
-Partial Refundable
-
-Air India Express
-
-IX-2608
-
-21:15
-
-14h 45m
-
-2 stops
-
-12:00
-
-₹23,855
-
-/Adult
-
-Get ₹0 off on total with CTFKAXIS
-
-Book
-
-Flight Details
-
-Partial Refundable
-
-Air India Express
-
-IX-1260
-
-21:25
-
-14h 35m
-
-1 stop
-
-12:00
-
-₹25,637
-
-/Adult
-
-Get ₹0 off on total with CTFKAXIS
-
-Book
-
-Flight Details
-
-Partial Refundable
-
-Air India Express
-
-IX-1040
-
-05:30
-
-6h 30m
-
-1 stop
-
-12:00
-
-₹26,732
-
-/Adult
-
-Get ₹0 off on total with CTFKAXIS
-
-Book
-
-Flight Details
-
-Partial Refundable
-
-Air India
-
-AI-2516
-
-05:00
-
-7h
-
-1 stop
-
-12:00
-
-₹29,705
 
 /Adult
 
@@ -2167,26 +2239,4 @@ Southwest Inn
 Hotel Minerva Grand Tirupati
 The Ambassador Hotel Pune
 7 Apple Hotel Aurangabad
-Hotel Shelton Rajamahendri
-Ideal Beach Resort
-Hotel Varanasi Inn
-Hotel Varuna
-Lotus Sutra Hotel
-Tribecca Select
-Hotel Channi Raja Mall Road
-JP Cordial
-Days Hotel Jaipur
-Hotel Banaras Haveli
-Hotel Parle International
-Alba Premier
-Hotel Southern
-Hotel Doda's Palace
-Citizen Hotel
-Hotel Leafio Mumbai
-Hotel Sawera Grand
-Meritas Crystal Resort
-The Beatle Hotel
-The Garden Asia Resort
-Virasat Mahal Heritage Hotel
-FabHotel Prime Orchard Hospitality
-Hotel A
+Hotel Shelton Rajamahendr

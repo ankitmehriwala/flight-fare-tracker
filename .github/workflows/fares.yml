@@ -2,7 +2,10 @@ name: Daily fare check
 
 on:
   schedule:
-    - cron: "0 2 * * *"    # 07:30 IST every day, ready before the 9 AM message (GitHub may start it late)
+    # GitHub often starts scheduled runs late (up to ~1h40m seen), worst at the top of the hour,
+    # so run early and off the hour, with a backup run; a second run on the same day keeps any price the first one found.
+    - cron: "17 0 * * *"   # 05:47 IST
+    - cron: "43 1 * * *"   # 07:13 IST backup
   workflow_dispatch:        # run by hand from the Actions tab
 
 permissions:
@@ -15,7 +18,7 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

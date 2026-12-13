@@ -20,9 +20,9 @@ Senior citizen
 
 Armed forces
 
-65
+66
 
-of 65 flights
+of 66 flights
 
 Stops
 
@@ -71,6 +71,10 @@ Morning
 Afternoon
 
 12 PM - 4 PM
+
+Evening
+
+4 PM - 8 PM
 
 Night
 
@@ -452,23 +456,23 @@ Book
 Partial Refundable
 Get ₹0 off on total with CTFKAXIS
 Flight details
-IndiGo
+Air India Express
 
-6E 6439, 6E 751
+IX 2018, IX 2746
 
-06:15
+05:50
 
 Bengaluru
 
-7h 55m
+7h 40m
 
-1 stop at CCU
+1 stop at HYD
 
-14:10
+13:30
 
 Bagdogra
 
-₹9,774
+₹9,855
 
 /adult
 
@@ -476,27 +480,28 @@ Book
 Partial Refundable
 Get ₹0 off on total with CTFKAXIS
 Flight details
-IndiGo
+Air India
 
-6E 6439, 6E 6134
+AI 2406, AI 9747
 
-06:15
+11:00
 
 Bengaluru
 
-11h 45m
+7h 10m
 
-1 stop at CCU
+1 stop at DEL
 
-18:00
+18:10
 
 Bagdogra
 
-₹9,774
+₹10,240
 
 /adult
 
 Book
+Change of terminals
 Partial Refundable
 Get ₹0 off on total with CTFKAXIS
 Flight details

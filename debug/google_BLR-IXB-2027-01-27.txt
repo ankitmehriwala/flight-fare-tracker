@@ -29,10 +29,31 @@ Search results
 No results returned.
 Best
 Cheapest
-from ₹16,810
+from ₹16,706
 Top flights
 Ranked based on price and conveniencePrices include required taxes + fees for 2 passengers. Optional charges and bag fees may apply.
 Sorted by top flights
+Departure
+Wed, Jan 27
+346 kg CO2e
+Avg emissions
+₹16,706
+7:10 AMKempegowda International Airport Bengaluru (BLR)
+Travel time: 1 hr 5 min
+8:15 AMChennai International Airport (MAA)
+IndiGoEconomyAirbus A320neo6E 6269
+Below average legroom (28 in)
+Emissions estimate: 85 kg CO2e
+Contrail warming potential: Low
+1 hr 30 min layoverChennai (MAA)
+9:45 AMChennai International Airport (MAA)
+Travel time: 2 hr 40 min
+12:25 PMBagdogra Airport (IXB)
+IndiGoEconomyAirbus A320neo6E 6518
+Below average legroom (28 in)
+Emissions estimate: 261 kg CO2e
+Contrail warming potential: Low
+Select flight
 Departure
 Wed, Jan 27
 278 kg CO2e
@@ -175,27 +196,6 @@ Contrail warming potential: Low
 Travel time: 1 hr 15 min
 6:00 PMBagdogra Airport (IXB)
 IndiGoEconomyAirbus A321neo6E 6134
-Below average legroom (28 in)
-Emissions estimate: 100 kg CO2e
-Contrail warming potential: Low
-Select flight
-Departure
-Wed, Jan 27
-332 kg CO2e
--9% emissions
-₹24,380
-9:25 AMKempegowda International Airport Bengaluru (BLR)
-Travel time: 2 hr 40 min
-12:05 PMNetaji Subhash Chandra Bose International Airport (CCU)
-IndiGoEconomyAirbus A321neo6E 503
-Below average legroom (28 in)
-Emissions estimate: 232 kg CO2e
-Contrail warming potential: Low
-1 hr layoverKolkata (CCU)
-1:05 PMNetaji Subhash Chandra Bose International Airport (CCU)
-Travel time: 1 hr 5 min
-2:10 PMBagdogra Airport (IXB)
-IndiGoEconomyAirbus A321neo6E 751
 Below average legroom (28 in)
 Emissions estimate: 100 kg CO2e
 Contrail warming potential: Low

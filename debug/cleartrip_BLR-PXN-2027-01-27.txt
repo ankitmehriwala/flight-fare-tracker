@@ -135,12 +135,12 @@ AXISCC
 
 with AXIS Bank Credit Cards
 
-Flat 12% off
+Flat 15% off
 
-YESCC
+CANARACC
 |
 
-with Yes Bank Credit Cards
+with Canara Bank Credit Cards
 
 Flat 15% off
 
@@ -233,7 +233,7 @@ IndiGo
 
 /Adult
 
-Get ₹0 off on total with CTFKAXIS
+Get ₹0 off on total with CANARACC
 
 Book
 
@@ -257,7 +257,7 @@ IndiGo
 
 /Adult
 
-Get ₹0 off on total with CTFKAXIS
+Get ₹0 off on total with CANARACC
 
 Book
 
@@ -281,7 +281,7 @@ IndiGo
 
 /Adult
 
-Get ₹0 off on total with CTFKAXIS
+Get ₹0 off on total with CANARACC
 
 Book
 
@@ -309,7 +309,7 @@ IndiGo
 
 /Adult
 
-Get ₹0 off on total with CTFKAXIS
+Get ₹0 off on total with CANARACC
 
 Book
 
@@ -333,7 +333,7 @@ IndiGo
 
 /Adult
 
-Get ₹0 off on total with CTFKAXIS
+Get ₹0 off on total with CANARACC
 
 Book
 

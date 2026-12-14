@@ -65,6 +65,7 @@ RESET
 Popular Filters
 Nonstop
 Morning Departure
+IndiGo
 AkasaAir
 Air India Express
 Air India
@@ -73,12 +74,13 @@ Show Red-Eyes
 Aircraft Model
 Airbus 32L
 Airbus A320 (Narrow-body)
+Airbus A321 (Narrow-body)
 Boeing 737 (Narrow-body)
 Boeing 737 MAX (Narrow-body)
 BEST
- 16960 | 02h 55m
+ 16906 | 05h 15m
 CHEAPEST
- 16960 | 02h 55m
+ 16906 | 05h 15m
 FASTEST
  16960 | 02h 55m
 Other Sort
@@ -91,7 +93,7 @@ Jan 25
 Jan 26
  8,213
 Jan 27
- 8,480
+ 8,233
 Jan 28
  9,248
 Jan 29
@@ -99,7 +101,7 @@ Jan 29
 Jan 30
  8,480
 Jan 31
- 9,354
+ 9,355
 Feb 01
  8,480
 Feb 02
@@ -107,39 +109,39 @@ Feb 02
 Feb 03
  8,213
 Feb 04
- 9,354
+ 8,213
 Feb 05
  8,755
 Feb 06
- 9,354
+ 8,213
 Feb 07
- 9,354
+ 8,213
 Feb 08
- 9,354
+ 8,213
 Feb 09
  8,213
 Feb 10
- 8,213
+ 9,855
 Feb 11
  9,355
 Feb 12
  9,355
 Feb 13
- 9,354
+ 9,355
 Feb 14
- 9,354
+ 9,355
 Feb 15
  9,355
 Feb 16
  9,697
 Feb 17
- 8,213
-Feb 18
  9,355
+Feb 18
+ 8,213
 Feb 19
- 8,213
+ 9,354
 Feb 20
- 8,213
+ 8,810
 Feb 21
  8,655
 AIRLINES
@@ -147,6 +149,88 @@ DEPART
 DURATION
 ARRIVE
 PRICE
+IndiGo
+6E-6269
+
+07:10
+
+Bengaluru
+05h 15m
+1 stop
+12:25
+
+Bagdogra
+ 16,906
+Avg  8,453
++ More Fare
+BOOK NOW
+Lock Price ₹
+2030
+BOOKNOW: Get extra Rs.440 instant discount on this flight
+More Fare Options Available
+✖
+Bengaluru - Bagdogra IndiGo • Wed-27Jan2027 • Departure at 07:10 - Arrival at 12:25
+SAVER
+16,906
+Baggage
+7Kgs Cabin Baggage
+15 Kgs Check-in Baggage
+Changeability
+Cancellation fee starts at Rs. 4299 onwards
+Date Change fee starts at Rs. 3499 onwards
+Add-Ons
+Paid Seat
+Paid Meal
+Refundable
+Selected
+Lock Now
+FLEXIPLUS
+18,174
+Baggage
+7Kgs Cabin Baggage
+15 Kgs Check-in Baggage
+Changeability
+Cancellation fee starts at Rs. 2499 onwards
+Date Change fee starts at Rs. 299 onwards
+Add-Ons
+Complimentary standard seat
+Complimentary meal
+Refundable
+Select
+Lock Now
+INDIGOUPFRONT
+24,906
+Baggage
+7Kgs Cabin Baggage
+20 Kgs Check-in Baggage
+Changeability
+Cancellation fee starts at Rs. 999 onwards
+Date Change fee starts at Rs. 0 onwards
+Add-Ons
+Complimentary Front row Economy Seat
+Complimentary Meal
+Refundable
+Select
+Lock Now
+EMTEXCLUSIVE
+19,602
+Baggage
+7Kgs Cabin Baggage
+15 Kgs Check-in Baggage
+Changeability
+Cancellation fee starts at Rs. 4299 onwards
+Date Change fee starts at Rs. 3499 onwards
+Add-Ons
+Paid Seat
+Paid Meal
+Refundable
+Select
+Lock Now
+Grand Total
+ 16,906
+*Additional charges may apply
+Book Now
+Flight Detail
 AkasaAir
 QP-1323
 
@@ -376,6 +460,170 @@ Select
 Lock Now
 Grand Total
  17,620
+*Additional charges may apply
+Book Now
+Flight Detail
+IndiGo
+6E- 443
+
+05:45
+
+Bengaluru
+02h 55m
+Non-stop
+08:40
+
+Bagdogra
+ 17,310
+Avg  8,655
++ More Fare
+BOOK NOW
+Lock Price ₹
+2078
+BOOKNOW: Get extra Rs.440 instant discount on this flight
+More Fare Options Available
+✖
+Bengaluru - Bagdogra IndiGo • Wed-27Jan2027 • Departure at 05:45 - Arrival at 08:40
+SAVER
+17,310
+Baggage
+7Kgs Cabin Baggage
+15 Kgs Check-in Baggage
+Changeability
+Cancellation fee starts at Rs. 4299 onwards
+Date Change fee starts at Rs. 3499 onwards
+Add-Ons
+Paid Seat
+Paid Meal
+Refundable
+Selected
+Lock Now
+FLEXIPLUS
+18,310
+Baggage
+7Kgs Cabin Baggage
+15 Kgs Check-in Baggage
+Changeability
+Cancellation fee starts at Rs. 2499 onwards
+Date Change fee starts at Rs. 299 onwards
+Add-Ons
+Complimentary standard seat
+Complimentary meal
+Refundable
+Select
+Lock Now
+INDIGOUPFRONT
+20,310
+Baggage
+7Kgs Cabin Baggage
+20 Kgs Check-in Baggage
+Changeability
+Cancellation fee starts at Rs. 999 onwards
+Date Change fee starts at Rs. 0 onwards
+Add-Ons
+Complimentary Front row Economy Seat
+Complimentary Meal
+Refundable
+Select
+Lock Now
+EMTEXCLUSIVE
+20,058
+Baggage
+7Kgs Cabin Baggage
+15 Kgs Check-in Baggage
+Changeability
+Cancellation fee starts at Rs. 4299 onwards
+Date Change fee starts at Rs. 3499 onwards
+Add-Ons
+Paid Seat
+Paid Meal
+Refundable
+Select
+Lock Now
+Grand Total
+ 17,310
+*Additional charges may apply
+Book Now
+Flight Detail
+IndiGo
+6E- 484
+
+07:30
+
+Bengaluru
+04h 45m
+1 stop
+12:15
+
+Bagdogra
+ 17,664
+Avg  8,832
++ More Fare
+BOOK NOW
+Lock Price ₹
+2120
+BOOKNOW: Get extra Rs.440 instant discount on this flight
+More Fare Options Available
+✖
+Bengaluru - Bagdogra IndiGo • Wed-27Jan2027 • Departure at 07:30 - Arrival at 12:15
+SAVER
+17,664
+Baggage
+7Kgs Cabin Baggage
+15 Kgs Check-in Baggage
+Changeability
+Cancellation fee starts at Rs. 4299 onwards
+Date Change fee starts at Rs. 3499 onwards
+Add-Ons
+Paid Seat
+Paid Meal
+Refundable
+Selected
+Lock Now
+FLEXIPLUS
+19,058
+Baggage
+7Kgs Cabin Baggage
+15 Kgs Check-in Baggage
+Changeability
+Cancellation fee starts at Rs. 2499 onwards
+Date Change fee starts at Rs. 299 onwards
+Add-Ons
+Complimentary standard seat
+Complimentary meal
+Refundable
+Select
+Lock Now
+INDIGOUPFRONT
+25,664
+Baggage
+7Kgs Cabin Baggage
+20 Kgs Check-in Baggage
+Changeability
+Cancellation fee starts at Rs. 999 onwards
+Date Change fee starts at Rs. 0 onwards
+Add-Ons
+Complimentary Front row Economy Seat
+Complimentary Meal
+Refundable
+Select
+Lock Now
+EMTEXCLUSIVE
+20,458
+Baggage
+7Kgs Cabin Baggage
+15 Kgs Check-in Baggage
+Changeability
+Cancellation fee starts at Rs. 4299 onwards
+Date Change fee starts at Rs. 3499 onwards
+Add-Ons
+Paid Seat
+Paid Meal
+Refundable
+Select
+Lock Now
+Grand Total
+ 17,664
 *Additional charges may apply
 Book Now
 Flight Detail
@@ -1052,258 +1300,4 @@ Baggage
 15 Kgs Check-in Baggage
 Changeability
 Cancellation fee starts at Rs. 5250 onwards
-Date Change fee starts at Rs. 3675 onwards
-Add-Ons
-Limited Free Seats
-Complimentary Meal
-Refundable
-Select
-Lock Now
-Grand Total
- 20,480
-*Additional charges may apply
-Book Now
-Flight Detail
-Enjoy Free Meals
-Air India
-AI-2868
-
-08:05
-
-Bengaluru
-10h 05m
-1 stop
-18:10
-
-Bagdogra
- 20,480
-Avg  10,240
-+ More Fare
-BOOK NOW
-Lock Price ₹
-2458
-9 Seats Left
-BOOKNOW: Get extra Rs.840 instant discount on this flight
-More Fare Options Available
-✖
-Bengaluru - Bagdogra Air India • Wed-27Jan2027 • Departure at 08:05 - Arrival at 18:10
-RETAIL
-20,480
-Baggage
-7KG Cabin Baggage
-15 Kgs Check-in Baggage
-Changeability
-Cancellation fee starts at Rs. 5250 onwards
-Date Change fee starts at Rs. 3675 onwards
-Add-Ons
-Limited Free seats available
-Refundable
-Selected
-Lock Now
-EMTEXCLUSIVE
-23,740
-Baggage
-7KG Cabin Baggage
-15 Kgs Check-in Baggage
-Changeability
-Cancellation fee starts at Rs. 5250 onwards
-Date Change fee starts at Rs. 3675 onwards
-Add-Ons
-Limited Free Seats
-Complimentary Meal
-Refundable
-Select
-Lock Now
-Grand Total
- 20,480
-*Additional charges may apply
-Book Now
-Flight Detail
-Enjoy Free Meals
-Air India
-AI-2654
-
-07:00
-
-Bengaluru
-11h 10m
-1 stop
-18:10
-
-Bagdogra
- 20,480
-Avg  10,240
-+ More Fare
-BOOK NOW
-Lock Price ₹
-2458
-9 Seats Left
-BOOKNOW: Get extra Rs.840 instant discount on this flight
-More Fare Options Available
-✖
-Bengaluru - Bagdogra Air India • Wed-27Jan2027 • Departure at 07:00 - Arrival at 18:10
-RETAIL
-20,480
-Baggage
-7KG Cabin Baggage
-15 Kgs Check-in Baggage
-Changeability
-Cancellation fee starts at Rs. 5250 onwards
-Date Change fee starts at Rs. 3675 onwards
-Add-Ons
-Limited Free seats available
-Refundable
-Selected
-Lock Now
-EMTEXCLUSIVE
-23,740
-Baggage
-7KG Cabin Baggage
-15 Kgs Check-in Baggage
-Changeability
-Cancellation fee starts at Rs. 5250 onwards
-Date Change fee starts at Rs. 3675 onwards
-Add-Ons
-Limited Free Seats
-Complimentary Meal
-Refundable
-Select
-Lock Now
-Grand Total
- 20,480
-*Additional charges may apply
-Book Now
-Flight Detail
-Enjoy Free Meals
-Air India
-AI-2868
-
-08:05
-
-Bengaluru
-11h 10m
-1 stop
-19:15
-
-Bagdogra
- 20,480
-Avg  10,240
-+ More Fare
-BOOK NOW
-Lock Price ₹
-2458
-9 Seats Left
-BOOKNOW: Get extra Rs.840 instant discount on this flight
-More Fare Options Available
-✖
-Bengaluru - Bagdogra Air India • Wed-27Jan2027 • Departure at 08:05 - Arrival at 19:15
-RETAIL
-20,480
-Baggage
-7KG Cabin Baggage
-15 Kgs Check-in Baggage
-Changeability
-Cancellation fee starts at Rs. 5250 onwards
-Date Change fee starts at Rs. 3675 onwards
-Add-Ons
-Limited Free seats available
-Refundable
-Selected
-Lock Now
-EMTEXCLUSIVE
-23,740
-Baggage
-7KG Cabin Baggage
-15 Kgs Check-in Baggage
-Changeability
-Cancellation fee starts at Rs. 5250 onwards
-Date Change fee starts at Rs. 3675 onwards
-Add-Ons
-Limited Free Seats
-Complimentary Meal
-Refundable
-Select
-Lock Now
-Grand Total
- 20,480
-*Additional charges may apply
-Book Now
-Flight Detail
-Enjoy Free Meals
-Air India
-AI-2810
-
-06:00
-
-Bengaluru
-12h 10m
-1 stop
-18:10
-
-Bagdogra
- 20,480
-Avg  10,240
-+ More Fare
-BOOK NOW
-Lock Price ₹
-2458
-9 Seats Left
-BOOKNOW: Get extra Rs.840 instant discount on this flight
-More Fare Options Available
-✖
-Bengaluru - Bagdogra Air India • Wed-27Jan2027 • Departure at 06:00 - Arrival at 18:10
-RETAIL
-20,480
-Baggage
-7KG Cabin Baggage
-15 Kgs Check-in Baggage
-Changeability
-Cancellation fee starts at Rs. 5250 onwards
-Date Change fee starts at Rs. 3675 onwards
-Add-Ons
-Limited Free seats available
-Refundable
-Selected
-Lock Now
-EMTEXCLUSIVE
-23,740
-Baggage
-7KG Cabin Baggage
-15 Kgs Check-in Baggage
-Changeability
-Cancellation fee starts at Rs. 5250 onwards
-Date Change fee starts at Rs. 3675 onwards
-Add-Ons
-Limited Free Seats
-Complimentary Meal
-Refundable
-Select
-Lock Now
-Grand Total
- 20,480
-*Additional charges may apply
-Book Now
-Flight Detail
-Enjoy Free Meals
-Air India
-AI-2654
-
-07:00
-
-Bengaluru
-12h 15m
-1 stop
-19:15
-
-Bagdogra
- 20,480
-Avg  10,240
-+ More Fare
-BOOK NOW
-Lock Price ₹
-2458
-9 Seats Left
-BOOKNOW: Get extra Rs.840 instant discount on this flight
-More Fare Options Available
-✖
-Bengaluru - Bagdogra Air India • Wed-27Jan2027 • Departure at 07:00 
+Date

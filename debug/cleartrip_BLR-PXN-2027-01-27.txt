@@ -90,9 +90,9 @@ FLIGHT PRICES
 
 Clear
 
-₹8,849 - ₹11,530
+₹8,849 - ₹12,750
 
-11530
+12750
 
 DURATION
 
@@ -128,33 +128,12 @@ CTFKAXIS
 
 with Flipkart Axis Credit Card
 
-Flat 12% off
-
-AXISCC
-|
-
-with AXIS Bank Credit Cards
-
-Flat 15% off
-
-CANARACC
-|
-
-with Canara Bank Credit Cards
-
 Flat 15% off
 
 CTHSBCTRAVELONE
 |
 
 with HSBC TravelOne Credit Card
-
-Flat 12% off
-
-AXISEMI
-|
-
-with AXIS Bank Credit Card EMI
 
 Up to 8% off + 5% Cashback
 
@@ -233,7 +212,7 @@ IndiGo
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -257,7 +236,7 @@ IndiGo
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -277,11 +256,11 @@ IndiGo
 
 14:55
 
-₹11,199
+₹12,419
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -305,11 +284,11 @@ IndiGo
 
 14:55
 
-₹11,199
+₹12,419
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 
@@ -329,11 +308,11 @@ IndiGo
 
 14:55
 
-₹11,530
+₹12,750
 
 /Adult
 
-Get ₹0 off on total with CANARACC
+Get ₹0 off on total with CTFKAXIS
 
 Book
 

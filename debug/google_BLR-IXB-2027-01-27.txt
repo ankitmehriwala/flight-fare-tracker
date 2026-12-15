@@ -26,13 +26,26 @@ Emissions
 Connecting airports
 Duration
 Search results
-No results returned.
+10 results returned.
 Best
 Cheapest
-from ₹16,706
+from ₹16,460
 Top flights
-Ranked based on price and conveniencePrices include required taxes + fees for 2 passengers. Optional charges and bag fees may apply.
+Ranked based on price and conveniencePrices include required taxes + fees for 2 passengers. Optional charges and bag fees may apply. Passenger assistance info.
 Sorted by top flights
+Departure
+Wed, Jan 27
+278 kg CO2e
+-24% emissions
+₹16,460
+5:45 AMKempegowda International Airport Bengaluru (BLR)
+Travel time: 2 hr 55 min
+8:40 AMBagdogra Airport (IXB)
+IndiGoEconomyAirbus A320neo6E 443
+Below average legroom (28 in)
+Emissions estimate: 278 kg CO2e
+Contrail warming potential: Low
+Select flight
 Departure
 Wed, Jan 27
 346 kg CO2e
@@ -52,19 +65,6 @@ Travel time: 2 hr 40 min
 IndiGoEconomyAirbus A320neo6E 6518
 Below average legroom (28 in)
 Emissions estimate: 261 kg CO2e
-Contrail warming potential: Low
-Select flight
-Departure
-Wed, Jan 27
-278 kg CO2e
--24% emissions
-₹16,810
-5:45 AMKempegowda International Airport Bengaluru (BLR)
-Travel time: 2 hr 55 min
-8:40 AMBagdogra Airport (IXB)
-IndiGoEconomyAirbus A320neo6E 443
-Below average legroom (28 in)
-Emissions estimate: 278 kg CO2e
 Contrail warming potential: Low
 Select flight
 Departure

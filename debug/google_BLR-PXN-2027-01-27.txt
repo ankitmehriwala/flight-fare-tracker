@@ -59,7 +59,7 @@ Departure
 Wed, Jan 27
 328 kg CO2e
 -10% emissions
-₹24,628
+₹23,054
 10:15 AMKempegowda International Airport Bengaluru (BLR)
 Travel time: 1 hr 20 min
 11:35 AMRajiv Gandhi International Airport (HYD)

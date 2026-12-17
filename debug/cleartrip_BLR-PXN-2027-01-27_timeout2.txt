@@ -34,9 +34,9 @@ Armed forces
 
 Up to ₹600 off
 
-No flights found for this search
+Sorry our servers are stumped with your request. Please check your url.
 
-Please try again, with different airports or dates
+Looks like you've entered a wrong url, please check the url or try searching again
 
 Home
 

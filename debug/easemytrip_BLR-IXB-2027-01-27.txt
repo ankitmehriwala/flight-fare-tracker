@@ -128,7 +128,7 @@ Feb 11
 Feb 12
  9,119
 Feb 13
- 9,939
+ 7,799
 Feb 14
  7,799
 Feb 15
@@ -144,7 +144,7 @@ Feb 19
 Feb 20
  7,799
 Feb 21
- 7,799
+ 8,671
 AIRLINES
 DEPART
 DURATION
@@ -266,6 +266,20 @@ Paid Seat
 Paid Meal
 Refundable
 Selected
+Lock Now
+EMTSPECIAL
+17,510
+Baggage
+7Kgs Cabin Baggage
+15 Kgs Check-in Baggage
+Changeability
+Cancellation fee starts at Rs. 3999 onwards
+Date Change fee starts at Rs. 2999 onwards
+Add-Ons
+Paid Seat
+Paid Meal
+Refundable
+Select
 Lock Now
 FLEXI
 18,710
@@ -1274,29 +1288,4 @@ Changeability
 Cancellation fee starts at Rs. 4299 onwards
 Date Change fee starts at Rs. 3499 onwards
 Add-Ons
-Paid Seat
-Paid Meal
-Refundable
-Select
-Lock Now
-Grand Total
- 21,070
-*Additional charges may apply
-Book Now
-Flight Detail
-IndiGo
-6E- 442
-
-08:25
-
-Bengaluru
-09h 35m
-1 stop
-18:00
-
-Bagdogra
- 21,070
-Avg  10,535
-+ More Fare
-BOOK NOW
-Lock
+Paid

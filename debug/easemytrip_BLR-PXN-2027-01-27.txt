@@ -92,6 +92,9 @@ After
 6 PM
 Flight Quality
 Show Red-Eyes
+Aircraft Model
+Airbus A320 (Narrow-body)
+Airbus A321 (Narrow-body)
 Airlines
 IndiGo
  

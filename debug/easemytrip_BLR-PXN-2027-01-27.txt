@@ -127,7 +127,7 @@ Jan 31
 Feb 01
  8,849
 Feb 02
- 7,904
+ 8,849
 Feb 03
  9,322
 Feb 04
@@ -165,7 +165,7 @@ Feb 19
 Feb 20
  8,849
 Feb 21
- 8,733
+ 7,904
 AIRLINES
 DEPART
 DURATION

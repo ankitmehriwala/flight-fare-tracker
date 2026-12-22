@@ -42,6 +42,10 @@ Submit Request
 
 Our representative will get back to you within 24-48 hours.
 
+Thank You!
+your query has been received.
+Our customer support will get in touch with you within 24 to 48 hours.
+Go to Home
 ONE WAY
  
 ROUND TRIP
@@ -99,11 +103,11 @@ Airlines
 IndiGo
  
 18,328
-BEST
+Best
  18328 | 05h 10m
-CHEAPEST
+Cheapest
  18328 | 05h 10m
-FASTEST
+fastest
  25488 | 04h 40m
 Other Sort
 Jan 23
@@ -166,10 +170,14 @@ Feb 20
  8,849
 Feb 21
  7,904
-AIRLINES
-DEPART
+Airlines
+ 
+Depart
+ 
 DURATION
+ 
 ARRIVE
+ 
 PRICE
 IndiGo
 6E-6439
@@ -185,7 +193,7 @@ Purnea
  18,328
 Avg  9,164
 + More Fare
-BOOK NOW
+Book Now
 Lock Price ₹
 2200
 BOOKNOW: Get extra Rs.440 instant discount on this flight
@@ -267,7 +275,7 @@ Purnea
  18,328
 Avg  9,164
 + More Fare
-BOOK NOW
+Book Now
 Lock Price ₹
 2200
 BOOKNOW: Get extra Rs.440 instant discount on this flight
@@ -349,7 +357,7 @@ Purnea
  25,488
 Avg  12,744
 + More Fare
-BOOK NOW
+Book Now
 Lock Price ₹
 3060
 BOOKNOW: Get extra Rs.440 instant discount on this flight
@@ -431,7 +439,7 @@ Purnea
  26,216
 Avg  13,108
 + More Fare
-BOOK NOW
+Book Now
 Lock Price ₹
 3146
 BOOKNOW: Get extra Rs.440 instant discount on this flight
@@ -513,7 +521,7 @@ Purnea
  26,216
 Avg  13,108
 + More Fare
-BOOK NOW
+Book Now
 Lock Price ₹
 3146
 BOOKNOW: Get extra Rs.440 instant discount on this flight

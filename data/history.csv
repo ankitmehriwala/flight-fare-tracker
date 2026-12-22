@@ -24,4 +24,4 @@ date,trip_id,lowest,best,google,cleartrip,easemytrip,note
 2026-12-21,t1,17510,EaseMyTrip,,,17510,Cleartrip failed: TimeoutError; Google Flights failed: Error
 2026-12-21,t2,17698,EaseMyTrip,,,17698,Cleartrip failed: TimeoutError; Google Flights failed: TimeoutError
 2026-12-22,t1,19260,EaseMyTrip,,,19260,Cleartrip failed: TimeoutError; Google Flights failed: TimeoutError
-2026-12-22,t2,18328,EaseMyTrip,,,18328,Cleartrip failed: TimeoutError; Google Flights failed: TimeoutError
+2026-12-22,t2,18328,EaseMyTrip,,,18328,Cleartrip failed: TimeoutError; Google Flights failed: RuntimeError

@@ -29,7 +29,7 @@ Search results
 No results returned.
 Best
 Cheapest
-from ₹18,500
+from ₹18,286
 All flights
 Prices include required taxes + fees for 2 passengers. Optional charges and bag fees may apply.
 Sorted by top flights
@@ -37,7 +37,7 @@ Departure
 Wed, Jan 27
 332 kg CO2e
 -9% emissions
-₹18,500
+₹18,286
 6:15 AMKempegowda International Airport Bengaluru (BLR)
 Travel time: 2 hr 30 min
 8:45 AMNetaji Subhash Chandra Bose International Airport (CCU)
@@ -59,7 +59,7 @@ Departure
 Wed, Jan 27
 328 kg CO2e
 -10% emissions
-₹23,054
+₹23,474
 10:15 AMKempegowda International Airport Bengaluru (BLR)
 Travel time: 1 hr 20 min
 11:35 AMRajiv Gandhi International Airport (HYD)

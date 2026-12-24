@@ -6,32 +6,16 @@ Trains
 Bus
 Holidays
 Cabs
-Activities
+ACTIVITIES
 Visa
 More
-Easyeloped
-For romantic getaways
-Easydarshan
-Spiritual tours in india
-Giftcard
-Buy giftcards here
-Offers
-Check best latest offers
+EasyEloped For Romantic Getaways EasyDarshan Spiritual Tours in India GiftCard Buy giftcards here Offers Check Best latest offers
 Customer Service
-Call Support
-Tel : 011 - 43131313, 43030303
-Mail Support
-Care@easemytrip.com
+Call Support Tel : 011 - 43131313, 43030303
+Mail Support Care@easemytrip.com
 INR|ENG
 Login or Signup
-Customer Login
-Login & check bookings
-Corporate Travel
-Login corporate account
-Agent Login
-Login your agent account
-My Booking
-Manage your bookings here
+Customer Login Login & check bookings Corporate Travel Login corporate account Agent Login Login your agent account My Booking Manage your bookings here
 ✖
 Group Booking Query
 Name
@@ -188,6 +172,7 @@ Avg  9,164
 BOOK NOW
 Lock Price ₹
 2200
+BOOKNOW: Get extra Rs.440 instant discount on this flight
 More Fare Options Available
 ✖
 Bengaluru - Purnea IndiGo • Wed-27Jan2027 • Departure at 06:15 - Arrival at 11:25
@@ -269,6 +254,7 @@ Avg  9,164
 BOOK NOW
 Lock Price ₹
 2200
+BOOKNOW: Get extra Rs.440 instant discount on this flight
 More Fare Options Available
 ✖
 Bengaluru - Purnea IndiGo • Wed-27Jan2027 • Departure at 04:55 - Arrival at 11:25
@@ -350,6 +336,7 @@ Avg  12,744
 BOOK NOW
 Lock Price ₹
 3060
+BOOKNOW: Get extra Rs.440 instant discount on this flight
 More Fare Options Available
 ✖
 Bengaluru - Purnea IndiGo • Wed-27Jan2027 • Departure at 10:15 - Arrival at 14:55
@@ -431,6 +418,7 @@ Avg  13,108
 BOOK NOW
 Lock Price ₹
 3146
+BOOKNOW: Get extra Rs.440 instant discount on this flight
 More Fare Options Available
 ✖
 Bengaluru - Purnea IndiGo • Wed-27Jan2027 • Departure at 09:15 - Arrival at 14:55
@@ -512,6 +500,7 @@ Avg  13,933
 BOOK NOW
 Lock Price ₹
 3344
+BOOKNOW: Get extra Rs.440 instant discount on this flight
 More Fare Options Available
 ✖
 Bengaluru - Purnea IndiGo • Wed-27Jan2027 • Departure at 07:30 - Arrival at 14:55

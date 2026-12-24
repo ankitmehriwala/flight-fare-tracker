@@ -98,11 +98,11 @@ Airbus A321 (Narrow-body)
 Airlines
 IndiGo
  
-17,698
+18,328
 BEST
- 17698 | 05h 10m
+ 18328 | 05h 10m
 CHEAPEST
- 17698 | 05h 10m
+ 18328 | 05h 10m
 FASTEST
  25488 | 04h 40m
 Other Sort
@@ -115,9 +115,9 @@ Jan 25
 Jan 26
  8,849
 Jan 27
- 8,849
+ 9,164
 Jan 28
- 7,904
+ 8,511
 Jan 29
  8,849
 Jan 30
@@ -133,9 +133,9 @@ Feb 03
 Feb 04
  9,322
 Feb 05
- 7,904
+ 8,511
 Feb 06
- 7,904
+ 9,164
 Feb 07
  8,849
 Feb 08
@@ -145,15 +145,15 @@ Feb 09
 Feb 10
  8,849
 Feb 11
- 7,904
+ 8,511
 Feb 12
  8,849
 Feb 13
- 7,904
+ 8,511
 Feb 14
  8,733
 Feb 15
- 7,904
+ 8,511
 Feb 16
  8,849
 Feb 17
@@ -165,7 +165,7 @@ Feb 19
 Feb 20
  8,849
 Feb 21
- 7,904
+ 8,511
 AIRLINES
 DEPART
 DURATION
@@ -182,18 +182,17 @@ Bengaluru
 11:25
 
 Purnea
- 17,698
-Avg  8,849
+ 18,328
+Avg  9,164
 + More Fare
 BOOK NOW
 Lock Price ₹
-2124
-BOOKNOW: Get extra Rs.440 instant discount on this flight
+2200
 More Fare Options Available
 ✖
 Bengaluru - Purnea IndiGo • Wed-27Jan2027 • Departure at 06:15 - Arrival at 11:25
 FLEXIPLUS
-17,698
+18,328
 Baggage
 7Kgs Cabin Baggage
 15 Kgs Check-in Baggage
@@ -207,7 +206,7 @@ Refundable
 Selected
 Lock Now
 SAVER
-18,496
+19,064
 Baggage
 7Kgs Cabin Baggage
 15 Kgs Check-in Baggage
@@ -221,7 +220,7 @@ Refundable
 Select
 Lock Now
 INDIGOUPFRONT
-31,768
+32,398
 Baggage
 7Kgs Cabin Baggage
 20 Kgs Check-in Baggage
@@ -235,7 +234,7 @@ Refundable
 Select
 Lock Now
 EMTEXCLUSIVE
-21,398
+22,040
 Baggage
 7Kgs Cabin Baggage
 15 Kgs Check-in Baggage
@@ -249,7 +248,7 @@ Refundable
 Select
 Lock Now
 Grand Total
- 17,698
+ 18,328
 *Additional charges may apply
 Book Now
 Flight Detail
@@ -270,7 +269,6 @@ Avg  9,164
 BOOK NOW
 Lock Price ₹
 2200
-BOOKNOW: Get extra Rs.440 instant discount on this flight
 More Fare Options Available
 ✖
 Bengaluru - Purnea IndiGo • Wed-27Jan2027 • Departure at 04:55 - Arrival at 11:25
@@ -352,7 +350,6 @@ Avg  12,744
 BOOK NOW
 Lock Price ₹
 3060
-BOOKNOW: Get extra Rs.440 instant discount on this flight
 More Fare Options Available
 ✖
 Bengaluru - Purnea IndiGo • Wed-27Jan2027 • Departure at 10:15 - Arrival at 14:55
@@ -434,7 +431,6 @@ Avg  13,108
 BOOK NOW
 Lock Price ₹
 3146
-BOOKNOW: Get extra Rs.440 instant discount on this flight
 More Fare Options Available
 ✖
 Bengaluru - Purnea IndiGo • Wed-27Jan2027 • Departure at 09:15 - Arrival at 14:55
@@ -510,18 +506,17 @@ Bengaluru
 14:55
 
 Purnea
- 27,008
-Avg  13,504
+ 27,866
+Avg  13,933
 + More Fare
 BOOK NOW
 Lock Price ₹
-3242
-BOOKNOW: Get extra Rs.440 instant discount on this flight
+3344
 More Fare Options Available
 ✖
 Bengaluru - Purnea IndiGo • Wed-27Jan2027 • Departure at 07:30 - Arrival at 14:55
 FLEXIPLUS
-27,008
+27,866
 Baggage
 7Kgs Cabin Baggage
 15 Kgs Check-in Baggage
@@ -535,7 +530,7 @@ Refundable
 Selected
 Lock Now
 SAVER
-25,066
+25,846
 Baggage
 7Kgs Cabin Baggage
 15 Kgs Check-in Baggage
@@ -549,7 +544,7 @@ Refundable
 Select
 Lock Now
 INDIGOUPFRONT
-34,916
+35,838
 Baggage
 7Kgs Cabin Baggage
 20 Kgs Check-in Baggage
@@ -563,7 +558,7 @@ Refundable
 Select
 Lock Now
 EMTEXCLUSIVE
-28,924
+29,804
 Baggage
 7Kgs Cabin Baggage
 15 Kgs Check-in Baggage
@@ -577,7 +572,7 @@ Refundable
 Select
 Lock Now
 Grand Total
- 27,008
+ 27,866
 *Additional charges may apply
 Book Now
 Flight Detail

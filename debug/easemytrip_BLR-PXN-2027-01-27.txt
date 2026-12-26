@@ -107,7 +107,7 @@ FASTEST
  26012 | 04h 40m
 Other Sort
 Jan 23
- 10,949
+ 12,314
 Jan 24
  8,733
 Jan 25
@@ -135,7 +135,7 @@ Feb 04
 Feb 05
  8,511
 Feb 06
- 9,164
+ 8,511
 Feb 07
  8,849
 Feb 08
@@ -151,7 +151,7 @@ Feb 12
 Feb 13
  8,511
 Feb 14
- 8,733
+ 8,511
 Feb 15
  8,511
 Feb 16
@@ -165,7 +165,7 @@ Feb 19
 Feb 20
  8,849
 Feb 21
- 8,511
+ 8,849
 AIRLINES
 DEPART
 DURATION
@@ -188,6 +188,7 @@ Avg  9,164
 BOOK NOW
 Lock Price ₹
 2200
+BOOKNOW: Get extra Rs.440 instant discount on this flight
 More Fare Options Available
 ✖
 Bengaluru - Purnea IndiGo • Wed-27Jan2027 • Departure at 06:15 - Arrival at 11:25
@@ -269,6 +270,7 @@ Avg  9,164
 BOOK NOW
 Lock Price ₹
 2200
+BOOKNOW: Get extra Rs.440 instant discount on this flight
 More Fare Options Available
 ✖
 Bengaluru - Purnea IndiGo • Wed-27Jan2027 • Departure at 04:55 - Arrival at 11:25
@@ -350,6 +352,7 @@ Avg  13,006
 BOOK NOW
 Lock Price ₹
 3122
+BOOKNOW: Get extra Rs.440 instant discount on this flight
 More Fare Options Available
 ✖
 Bengaluru - Purnea IndiGo • Wed-27Jan2027 • Departure at 10:15 - Arrival at 14:55
@@ -431,6 +434,7 @@ Avg  13,371
 BOOK NOW
 Lock Price ₹
 3210
+BOOKNOW: Get extra Rs.440 instant discount on this flight
 More Fare Options Available
 ✖
 Bengaluru - Purnea IndiGo • Wed-27Jan2027 • Departure at 09:15 - Arrival at 14:55
@@ -506,17 +510,18 @@ Bengaluru
 14:55
 
 Purnea
- 28,392
-Avg  14,196
+ 27,532
+Avg  13,766
 + More Fare
 BOOK NOW
 Lock Price ₹
-3408
+3304
+BOOKNOW: Get extra Rs.440 instant discount on this flight
 More Fare Options Available
 ✖
 Bengaluru - Purnea IndiGo • Wed-27Jan2027 • Departure at 07:30 - Arrival at 14:55
 FLEXIPLUS
-28,392
+27,532
 Baggage
 7Kgs Cabin Baggage
 15 Kgs Check-in Baggage
@@ -530,7 +535,7 @@ Refundable
 Selected
 Lock Now
 SAVER
-26,372
+25,590
 Baggage
 7Kgs Cabin Baggage
 15 Kgs Check-in Baggage
@@ -544,7 +549,7 @@ Refundable
 Select
 Lock Now
 INDIGOUPFRONT
-36,364
+35,442
 Baggage
 7Kgs Cabin Baggage
 20 Kgs Check-in Baggage
@@ -558,7 +563,7 @@ Refundable
 Select
 Lock Now
 EMTEXCLUSIVE
-30,398
+29,516
 Baggage
 7Kgs Cabin Baggage
 15 Kgs Check-in Baggage
@@ -572,7 +577,7 @@ Refundable
 Select
 Lock Now
 Grand Total
- 28,392
+ 27,532
 *Additional charges may apply
 Book Now
 Flight Detail

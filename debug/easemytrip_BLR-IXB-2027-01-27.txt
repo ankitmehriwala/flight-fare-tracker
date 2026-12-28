@@ -94,7 +94,7 @@ Jan 25
 Jan 26
  8,688
 Jan 27
- 8,453
+ 8,233
 Jan 28
  8,799
 Jan 29
@@ -348,20 +348,6 @@ Paid Seat
 Paid Meal
 Refundable
 Selected
-Lock Now
-EMTSPECIAL
-18,658
-Baggage
-7Kgs Cabin Baggage
-15 Kgs Check-in Baggage
-Changeability
-Cancellation fee starts at Rs. 3999 onwards
-Date Change fee starts at Rs. 2999 onwards
-Add-Ons
-Paid Seat
-Paid Meal
-Refundable
-Select
 Lock Now
 FLEXI
 20,058
@@ -1292,3 +1278,27 @@ Paid Seat
 Paid Meal
 Refundable
 Select
+Lock Now
+Grand Total
+ 21,070
+*Additional charges may apply
+Book Now
+Flight Detail
+IndiGo
+6E- 227
+
+04:55
+
+Bengaluru
+05h 55m
+1 stop
+10:50
+
+Bagdogra
+ 21,070
+Avg  10,535
++ More Fare
+BOOK NOW
+Lock Price ₹
+2530
+BOOKNOW: Get extra R

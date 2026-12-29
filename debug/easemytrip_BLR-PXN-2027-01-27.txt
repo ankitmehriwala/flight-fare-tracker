@@ -107,7 +107,7 @@ FASTEST
  26012 | 04h 40m
 Other Sort
 Jan 23
- 12,314
+ 11,579
 Jan 24
  12,104
 Jan 25
@@ -428,6 +428,88 @@ Bengaluru
 14:55
 
 Purnea
+ 26,012
+Avg  13,006
++ More Fare
+BOOK NOW
+Lock Price ₹
+3122
+BOOKNOW: Get extra Rs.440 instant discount on this flight
+More Fare Options Available
+✖
+Bengaluru - Purnea IndiGo • Wed-27Jan2027 • Departure at 09:15 - Arrival at 14:55
+FLEXIPLUS
+26,012
+Baggage
+7Kgs Cabin Baggage
+15 Kgs Check-in Baggage
+Changeability
+Cancellation fee starts at Rs. 2499 onwards
+Date Change fee starts at Rs. 299 onwards
+Add-Ons
+Complimentary standard seat
+Complimentary meal
+Refundable
+Selected
+Lock Now
+SAVER
+24,208
+Baggage
+7Kgs Cabin Baggage
+15 Kgs Check-in Baggage
+Changeability
+Cancellation fee starts at Rs. 4299 onwards
+Date Change fee starts at Rs. 3499 onwards
+Add-Ons
+Paid Seat
+Paid Meal
+Refundable
+Select
+Lock Now
+INDIGOUPFRONT
+33,830
+Baggage
+7Kgs Cabin Baggage
+20 Kgs Check-in Baggage
+Changeability
+Cancellation fee starts at Rs. 999 onwards
+Date Change fee starts at Rs. 0 onwards
+Add-Ons
+Complimentary Front row Economy Seat
+Complimentary Meal
+Refundable
+Select
+Lock Now
+EMTEXCLUSIVE
+27,954
+Baggage
+7Kgs Cabin Baggage
+15 Kgs Check-in Baggage
+Changeability
+Cancellation fee starts at Rs. 4299 onwards
+Date Change fee starts at Rs. 3499 onwards
+Add-Ons
+Paid Seat
+Paid Meal
+Refundable
+Select
+Lock Now
+Grand Total
+ 26,012
+*Additional charges may apply
+Book Now
+Flight Detail
+IndiGo
+6E- 484
+
+07:30
+
+Bengaluru
+07h 25m
+1 stop
+14:55
+
+Purnea
  26,742
 Avg  13,371
 + More Fare
@@ -437,7 +519,7 @@ Lock Price ₹
 BOOKNOW: Get extra Rs.440 instant discount on this flight
 More Fare Options Available
 ✖
-Bengaluru - Purnea IndiGo • Wed-27Jan2027 • Departure at 09:15 - Arrival at 14:55
+Bengaluru - Purnea IndiGo • Wed-27Jan2027 • Departure at 07:30 - Arrival at 14:55
 FLEXIPLUS
 26,742
 Baggage
@@ -496,88 +578,6 @@ Select
 Lock Now
 Grand Total
  26,742
-*Additional charges may apply
-Book Now
-Flight Detail
-IndiGo
-6E- 484
-
-07:30
-
-Bengaluru
-07h 25m
-1 stop
-14:55
-
-Purnea
- 27,532
-Avg  13,766
-+ More Fare
-BOOK NOW
-Lock Price ₹
-3304
-BOOKNOW: Get extra Rs.440 instant discount on this flight
-More Fare Options Available
-✖
-Bengaluru - Purnea IndiGo • Wed-27Jan2027 • Departure at 07:30 - Arrival at 14:55
-FLEXIPLUS
-27,532
-Baggage
-7Kgs Cabin Baggage
-15 Kgs Check-in Baggage
-Changeability
-Cancellation fee starts at Rs. 2499 onwards
-Date Change fee starts at Rs. 299 onwards
-Add-Ons
-Complimentary standard seat
-Complimentary meal
-Refundable
-Selected
-Lock Now
-SAVER
-25,590
-Baggage
-7Kgs Cabin Baggage
-15 Kgs Check-in Baggage
-Changeability
-Cancellation fee starts at Rs. 4299 onwards
-Date Change fee starts at Rs. 3499 onwards
-Add-Ons
-Paid Seat
-Paid Meal
-Refundable
-Select
-Lock Now
-INDIGOUPFRONT
-35,442
-Baggage
-7Kgs Cabin Baggage
-20 Kgs Check-in Baggage
-Changeability
-Cancellation fee starts at Rs. 999 onwards
-Date Change fee starts at Rs. 0 onwards
-Add-Ons
-Complimentary Front row Economy Seat
-Complimentary Meal
-Refundable
-Select
-Lock Now
-EMTEXCLUSIVE
-29,516
-Baggage
-7Kgs Cabin Baggage
-15 Kgs Check-in Baggage
-Changeability
-Cancellation fee starts at Rs. 4299 onwards
-Date Change fee starts at Rs. 3499 onwards
-Add-Ons
-Paid Seat
-Paid Meal
-Refundable
-Select
-Lock Now
-Grand Total
- 27,532
 *Additional charges may apply
 Book Now
 Flight Detail

@@ -100,11 +100,11 @@ IndiGo
  
 18,328
 BEST
- 18328 | 05h 10m
+ 18328 | 06h 30m
 CHEAPEST
- 18328 | 05h 10m
+ 18328 | 06h 30m
 FASTEST
- 25488 | 04h 40m
+ 25246 | 04h 40m
 Other Sort
 Jan 23
  11,579
@@ -172,88 +172,6 @@ DURATION
 ARRIVE
 PRICE
 IndiGo
-6E-6439
-
-06:15
-
-Bengaluru
-05h 10m
-1 stop
-11:25
-
-Purnea
- 18,328
-Avg  9,164
-+ More Fare
-BOOK NOW
-Lock Price ₹
-2200
-BOOKNOW: Get extra Rs.440 instant discount on this flight
-More Fare Options Available
-✖
-Bengaluru - Purnea IndiGo • Wed-27Jan2027 • Departure at 06:15 - Arrival at 11:25
-FLEXIPLUS
-18,328
-Baggage
-7Kgs Cabin Baggage
-15 Kgs Check-in Baggage
-Changeability
-Cancellation fee starts at Rs. 2499 onwards
-Date Change fee starts at Rs. 299 onwards
-Add-Ons
-Complimentary standard seat
-Complimentary meal
-Refundable
-Selected
-Lock Now
-SAVER
-19,064
-Baggage
-7Kgs Cabin Baggage
-15 Kgs Check-in Baggage
-Changeability
-Cancellation fee starts at Rs. 4299 onwards
-Date Change fee starts at Rs. 3499 onwards
-Add-Ons
-Paid Seat
-Paid Meal
-Refundable
-Select
-Lock Now
-INDIGOUPFRONT
-32,398
-Baggage
-7Kgs Cabin Baggage
-20 Kgs Check-in Baggage
-Changeability
-Cancellation fee starts at Rs. 999 onwards
-Date Change fee starts at Rs. 0 onwards
-Add-Ons
-Complimentary Front row Economy Seat
-Complimentary Meal
-Refundable
-Select
-Lock Now
-EMTEXCLUSIVE
-22,040
-Baggage
-7Kgs Cabin Baggage
-15 Kgs Check-in Baggage
-Changeability
-Cancellation fee starts at Rs. 4299 onwards
-Date Change fee starts at Rs. 3499 onwards
-Add-Ons
-Paid Seat
-Paid Meal
-Refundable
-Select
-Lock Now
-Grand Total
- 18,328
-*Additional charges may apply
-Book Now
-Flight Detail
-IndiGo
 6E- 227
 
 04:55
@@ -270,7 +188,6 @@ Avg  9,164
 BOOK NOW
 Lock Price ₹
 2200
-BOOKNOW: Get extra Rs.440 instant discount on this flight
 More Fare Options Available
 ✖
 Bengaluru - Purnea IndiGo • Wed-27Jan2027 • Departure at 04:55 - Arrival at 11:25
@@ -317,7 +234,7 @@ Refundable
 Select
 Lock Now
 EMTEXCLUSIVE
-22,040
+22,230
 Baggage
 7Kgs Cabin Baggage
 15 Kgs Check-in Baggage
@@ -346,18 +263,17 @@ Bengaluru
 14:55
 
 Purnea
- 25,488
-Avg  12,744
+ 25,246
+Avg  12,623
 + More Fare
 BOOK NOW
 Lock Price ₹
-3060
-BOOKNOW: Get extra Rs.440 instant discount on this flight
+3030
 More Fare Options Available
 ✖
 Bengaluru - Purnea IndiGo • Wed-27Jan2027 • Departure at 10:15 - Arrival at 14:55
 FLEXIPLUS
-25,488
+25,246
 Baggage
 7Kgs Cabin Baggage
 15 Kgs Check-in Baggage
@@ -371,7 +287,7 @@ Refundable
 Selected
 Lock Now
 SAVER
-23,684
+23,464
 Baggage
 7Kgs Cabin Baggage
 15 Kgs Check-in Baggage
@@ -399,7 +315,7 @@ Refundable
 Select
 Lock Now
 EMTEXCLUSIVE
-27,362
+27,346
 Baggage
 7Kgs Cabin Baggage
 15 Kgs Check-in Baggage
@@ -413,7 +329,7 @@ Refundable
 Select
 Lock Now
 Grand Total
- 25,488
+ 25,246
 *Additional charges may apply
 Book Now
 Flight Detail
@@ -428,18 +344,17 @@ Bengaluru
 14:55
 
 Purnea
- 25,488
-Avg  12,744
+ 25,246
+Avg  12,623
 + More Fare
 BOOK NOW
 Lock Price ₹
-3060
-BOOKNOW: Get extra Rs.440 instant discount on this flight
+3030
 More Fare Options Available
 ✖
 Bengaluru - Purnea IndiGo • Wed-27Jan2027 • Departure at 09:15 - Arrival at 14:55
 FLEXIPLUS
-25,488
+25,246
 Baggage
 7Kgs Cabin Baggage
 15 Kgs Check-in Baggage
@@ -453,7 +368,7 @@ Refundable
 Selected
 Lock Now
 SAVER
-23,684
+23,464
 Baggage
 7Kgs Cabin Baggage
 15 Kgs Check-in Baggage
@@ -481,7 +396,7 @@ Refundable
 Select
 Lock Now
 EMTEXCLUSIVE
-27,362
+27,346
 Baggage
 7Kgs Cabin Baggage
 15 Kgs Check-in Baggage
@@ -495,7 +410,7 @@ Refundable
 Select
 Lock Now
 Grand Total
- 25,488
+ 25,246
 *Additional charges may apply
 Book Now
 Flight Detail
@@ -510,18 +425,17 @@ Bengaluru
 14:55
 
 Purnea
- 26,216
-Avg  13,108
+ 25,968
+Avg  12,984
 + More Fare
 BOOK NOW
 Lock Price ₹
-3146
-BOOKNOW: Get extra Rs.440 instant discount on this flight
+3118
 More Fare Options Available
 ✖
 Bengaluru - Purnea IndiGo • Wed-27Jan2027 • Departure at 07:30 - Arrival at 14:55
 FLEXIPLUS
-26,216
+25,968
 Baggage
 7Kgs Cabin Baggage
 15 Kgs Check-in Baggage
@@ -535,7 +449,7 @@ Refundable
 Selected
 Lock Now
 SAVER
-24,346
+24,120
 Baggage
 7Kgs Cabin Baggage
 15 Kgs Check-in Baggage
@@ -563,7 +477,7 @@ Refundable
 Select
 Lock Now
 EMTEXCLUSIVE
-28,108
+28,094
 Baggage
 7Kgs Cabin Baggage
 15 Kgs Check-in Baggage
@@ -577,7 +491,7 @@ Refundable
 Select
 Lock Now
 Grand Total
- 26,216
+ 25,968
 *Additional charges may apply
 Book Now
 Flight Detail
